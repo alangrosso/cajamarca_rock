@@ -1,0 +1,73 @@
+artist_id,artist_name,album_type,album_id,album_name,release_date,total_tracks,type,disc_number,explicit,track_id,track_name,track_popularity,track_number,fecha_actual,album_type_correccion
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,single,3mUa1H0jBjkT1PvzHnkOJF,DROGALCATRAZ,2024-11-01,1,album,1,True,07pRfl9ZRGN0a8hQCISNOi,DROGALCATRAZ,9,1,2025-01-01,single
+7xtqfIx93rFeDgL5lLuLep,Just River,single,6I9AQgi9jJLGrBM5hSaG5g,Te Conocí Bailando,2024-10-18,1,album,1,False,0c0vVeD9WKlawLBIBP3w36,Te Conocí Bailando,13,1,2025-01-01,single
+6XwYJJPibotLLxUIP4URWn,Irrational,single,7LGfPs1KnLgSjDTHY8vjwa,Redemption,2024-10-18,1,album,1,True,2hUcTyErBW88vFMGAh6ALW,Redemption,0,1,2025-01-01,single
+6LrItncjGVQ18xW8MQwzHc,Renato Angulo,album,0etqT0g35INbbESE98bI5b,El Camino del amor,2024-10-29,14,album,1,False,0c0jGQiVDHMBb5svghv4dj,Errael,28,12,2025-01-01,album
+2eRwOm9evXAPhvBPBL8usg,Lycan Force,single,2NdvfArRVlBGYazaaMognd,Aire,2024-10-14,1,album,1,False,1ZKcp4577iorXem9zXlMlz,Aire,0,1,2025-01-01,single
+3KiIdZ8MrNL9OPKlJLmWkD,Bandera Negra,single,6KIlU5lBv99tiqa8hifPTe,Granadilla,2024-10-14,1,album,1,True,6yV50T61MaFO2maobG2In5,Granadilla,0,1,2025-01-01,single
+78zkwFRyrCKKkeiNItka0E,D'Stierro,single,7sHmMJsoPoirNCU0v8Ay4r,Justicia,2024-09-29,1,album,1,False,3NRKmkYawYRTNICzMYCZhy,Justicia,1,1,2025-01-01,single
+26f0H426Jpzup2e4PocR46,Everens,single,2MQtNnki8XXF5NyIog9CxT,Multitud Ciega,2024-10-06,1,album,1,False,3sSGRNfr9L4LkNPJxjM45g,Multitud Ciega,8,1,2025-01-01,single
+3qtJga5Den3VUN5y8XrryB,Eterno,single,4mhxW5bWWY5xZ3ScYJTijn,Ansiedad,2024-09-06,1,album,1,False,3o0ut3LM6OzuTktR0dahbB,Ansiedad,0,1,2025-01-01,single
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,single,258n3FcZpMn8W8mZxoDBOJ,Espíritu Errante,2023-10-08,1,album,1,True,7I0axLnaT9IWLVRcOwxFRN,Espíritu Errante,5,1,2025-01-01,single
+7pr1LHAky7whXPwYsZQtME,Hékvba,single,3xskJNYkaO9FCDwsDsFmuW,El Viajero Perdido,2024-09-13,1,album,1,False,12FdrWlrdVdpxDtxSDhjTV,El Viajero Perdido,0,1,2025-01-01,single
+5r1XtqeJmrchp1M2qTgcMe,Ultratensión,single,7r8lyQaxUpYrED7XMCYsTR,Destructivo,2024-08-19,1,album,1,False,4zDXLjGaXtUzMuanFasHBg,Destructivo,0,1,2025-01-01,single
+7iqoRq37T7pMLBOSPl6ynt,Lulium,single,4uEZVIRekRZ2juzLlAOCxr,Bajo La Luna,2024-07-26,1,album,1,False,1RpvTR5OyogPUcUbqlrImE,Bajo La Luna,6,1,2025-01-01,single
+21nTUDwniv8ZWZTT9NHKyF,Parque Catarsis,single,19PdYiqriExWjbtjB9nhjE,El Imaginario De Volver,2024-06-17,1,album,1,False,43ne48zMwe7wQaTo31wWK3,El Imaginario De Volver,0,1,2025-01-01,single
+3IOKGoWr7iCXwx2ZSclEmm,The Strangers,single,5LtpVVKWvS9RI1UwGJkh6N,Atardecer,2024-06-12,1,album,1,False,4d4ZxnG7BT2BSce0SM7WD6,Atardecer,0,1,2025-01-01,single
+0IDdCCKqdNJo3zwDNsnerG,Hyena,single,3f1s1VkNkeIcdrEYCx5sZ9,About Rock and Roll,2024-05-03,1,album,1,False,5riws1d0zzx5Tvs10xTCYm,About Rock and Roll,7,1,2025-01-01,single
+74Init4LokK2sCAMn6ne9Z,Nique,single,3S01HuWlK2lTRDMB03wLtG,Cuando Te Vean Caminar,2024-04-26,1,album,1,False,3KkfcoQTUexU2w8G6UgCI0,Cuando Te Vean Caminar,4,1,2025-01-01,single
+2f91Zj5oN2BOPhQKLjmTQS,Criogenia,album,4LQc8YALX9NnVMx0mbWUiD,Huyendo,2024-05-01,15,album,1,False,6Tbr7nsfq3RfXD0x1difut,Huyendo,0,1,2025-01-01,album
+0EDDgDcnN2xquqsjW9TlQU,Ia Suite,single,10Whi9qcHB6BeRZLZYAcJ3,¿Que Nos Pasa?,2023-08-04,3,album,1,False,7HqCGMtJB9yaVPlP8L8tBt,Tequila Shot,0,2,2025-01-01,ep
+6DamszKwzoGhWaNgJH8wvR,Cesar Altez,single,49ktGlfLpsE2kNxgxTLKjz,Tres,2024-05-15,1,album,1,False,0nIirhbaHVbP79Ts80WVVm,Tres,0,1,2025-01-01,single
+4iaElszhAl7654QucTxld6,Cancerbero,album,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,album,1,False,5dGxtQMvCjilFmnVQrPafm,Manos Atadas,0,2,2025-01-01,album
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,single,3f54UtKqzfz2Sq0x9Vmfbe,TESIENTESPARTE,2024-03-22,1,album,1,False,32yqLyX6KPv4A6K6cDIykc,TESIENTESPARTE,2,1,2025-01-01,single
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,album,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,album,1,False,4fHHniYv9Jz2H7rRmtaN5p,Ruma Kamachec,0,2,2025-01-01,ep
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,album,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,album,1,False,4dMd4rexLwU2cAV0mHyb1V,Maledicence,0,3,2025-01-01,album
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,album,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,album,1,False,01OBNkeEAMNp3Yq3GICdnG,Escapar,0,2,2025-01-01,album
+2jThHNUKXdCApQxpLGI59J,Humo Azul,single,0qMkbr67hFKRkc2xRT2Tnl,Perpetuo,2023-12-19,3,album,1,False,7d8y7Qe9sSl446ZhJQTrq0,Corazones rotos,1,1,2025-01-01,ep
+6QevX2rjH030ZkaT3F2wuh,Karikatumba,album,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,album,1,False,1P2obY1v192NxMVOZktaP9,Verdad,0,2,2025-01-01,album
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,album,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,album,1,False,62zAc6wSV0RHJfMbFuNv6m,CON LOKURA,0,3,2025-01-01,album
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,album,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,album,1,False,40F2i6NN892zhdBWFhI0dC,Regresar,1,5,2025-01-01,album
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,album,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,album,1,False,2rridz6w4ARxKUo2VLkXWH,Ciudad,0,9,2025-01-01,album
+1pcj1HjdASRUdmj724Zoz0,Padme,album,2EiehhCqXjHIG6qqAywcyj,El Inicio De Un Nuevo día,2017-09-15,9,album,1,False,2RvUH9qZRY8Z1vlnWnPMXO,Animales mecánicos,0,4,2025-01-01,album
+6oZvuD38igJklIEzl6nOpm,Regret,single,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,album,1,False,4OP0BydDEr4Y8OOtZ9q3jT,Voces,0,2,2025-01-01,ep
+3dE4EN5gLrnUrPctVqQhAn,Deklive,single,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,album,1,True,3Nj1VKkONtZYTLSTYUQkOu,Buscando una salida,0,1,2025-01-01,ep
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,single,4ocZORUDTXHuPyCFW1abvc,Viviendo De Ilusiones,2023-03-13,1,album,1,False,7kAKoaAshM6jbcvD6GiZtK,Viviendo De Ilusiones,0,1,2025-01-01,single
+7sDsY0zrwRNc508eXMav25,Dehidre,single,4d0Qs5839PFj6JEiIsDCNB,Lilith,2023-05-05,1,album,1,False,4J41g2ykleAmcRi3rWVvQq,Lilith,0,1,2025-01-01,single
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,single,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,album,1,False,7Dhhs9TpKqk5RBI9kjRuBS,Expiación,0,1,2025-01-01,ep
+4itR4NjgjNWc6fL5xZLKao,Colapso,single,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,album,1,False,32SfU1ntOhT01IkOHo8beD,Despertar,0,5,2025-01-01,ep
+29My4UUnBxYkH9QfOklMd8,Inner Sins,single,08UtJlyy11QRSO22DUYYt6,Espiral,2022-06-26,3,album,1,False,2XhMAup5h1hX9Apzd1vUNq,Beatniks,0,1,2025-01-01,ep
+4mnmiDdlrvwc5ukEdUGm2p,Vanderlast,single,6KWBxD6LcfSPoGJrwm8BK2,Floops,2022-08-25,1,album,1,False,0gzukNHVyc8m7GBDNOEh6v,Floops,0,1,2025-01-01,single
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,album,0GvgFlybW5MNKL3Oqf6dqx,Ishguin,2022-01-08,8,album,1,False,7uEJUUHY0nH6XXyOC9Wtil,Los Gobernados,1,2,2025-01-01,album
+4aDEsatTjLetYKuP72qMix,Los Avezados Del Mashcón,single,0KtBj9cWsYAlJ8V3CRPYx5,S/t,2019-05-30,2,album,1,True,5FaB6uqgzynt2rPSlhBjGd,Me Roban,0,1,2025-01-01,ep
+0VCwqYrE6JomnY9gWkF75k,Transgresión,single,5n1AU42TZmx2iYZ5dOTCKd,Creo En mí,2021-01-26,1,album,1,True,2Yrq3kPD5NxqKKmrnUdLXZ,Creo En mí,0,1,2025-01-01,single
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,album,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,album,1,False,5WshpjlYFCGYMuSLZ08Xvn,Hit Heaven,1,9,2025-01-01,album
+2WwF76QFx9sCoKnOMwt9No,Absenta,album,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,album,1,False,3UkzehUOlx4IQf2ej9bhVM,Fiesta En El Hoyo,2,2,2025-01-01,album
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,single,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,album,1,False,2WkL7354uC68qiRWuUKyuj,A Través,0,4,2025-01-01,ep
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,single,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,album,1,False,2jqTwO1P59pqH10Myoc2lH,Bandicoot,0,2,2025-01-01,ep
+6FwscGfL7yFa16qvtP57Cn,La Parka,compilation,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,album,1,False,0fi06cFC8PakfmKIluN4lp,Hoy,0,5,2025-01-01,album
+0qS17a43EOnCF5OP7G9Msb,Da Forest,single,7Dbcm05L4W5F74Mxv2mFV3,Temblores,2020-03-27,1,album,1,False,77A7l3c55tYq2hN8UHEawa,Temblores,0,1,2025-01-01,single
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,album,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,album,1,False,3D8zlsAfRxE0xqDRSvrgNZ,Toro Nagashi,0,4,2025-01-01,album
+2ajHn59RiqeMcI9hxtwbwF,Capitán Mad,single,3iWG5cMcxxRTp2YFyqyP67,En Nombre de la Guerra,2020-05-10,1,album,1,False,0MV16NS3n9XUXsKW0sgb8y,En Nombre de la Guerra,0,1,2025-01-01,single
+0bF3m19rLS4Am2uH3ymnJK,Los Sueños Mueren Primero,single,32RdketLOABpqeBKxWGyZw,Réquiem,2020-04-01,1,album,1,False,42EHq8OgpYUle4qBNNK1nq,Réquiem,0,1,2025-01-01,single
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,album,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,album,1,False,2DJc8IB2dfaowDDqpAZw84,Entre tanta gente,0,3,2025-01-01,album
+5aSTa7hXCa6B8TxZcTXema,Dpurap,single,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,album,1,False,26pjcvF9FwpZthbqROgDtY,Olvidarte,0,2,2025-01-01,ep
+0LyfQWJT6nXafLPZqxe9Of,Various Artists,compilation,5m6Oa4QBFLww1NVzyv7wrh,"Caxamarca Hardcore, Vol. I",2011-09-01,14,album,1,False,0ixcp5eLT5aQPYfHBSmIF2,Quien Piensa En Ellos,0,12,2025-01-01,album
+48ETrgnNcuvTY9H6Q0m860,De Acero,single,24hwDR0Byi0U3yyrdLZPfc,2 - 0,2021-01-31,2,album,1,True,56kyHo1jpXWsm8LHkUNuaa,Caer,0,2,2025-01-01,ep
+6YHg4HUoFJbY954zLi2iUv,Fóbetor,single,2WS4UZ6cQtRjuNK3nrSEOi,La canción Sin Nombre,2019-11-20,1,album,1,False,1XSYnuMLYbac6htUFAkWYA,La canción Sin Nombre,0,1,2025-01-01,single
+0LyfQWJT6nXafLPZqxe9Of,Various Artists,compilation,6QNUHnaSqsjshiU1e62VNW,Underpop 4.1,2018-02-28,21,album,1,False,6fvgjPEv9qKezm9HgC33dZ,Estrella,0,4,2025-01-01,album
+48vuSIheJozFJH4rR7hig4,Batecaña,single,6J6cMp7olzRGf6xmEXJp4E,No Sé Quién Soy Yo Pero No Soy Yo,2018-05-14,3,album,1,True,4tDRRWNXoomdCLKSvogIYT,Domingo Por La mañana,0,2,2025-01-01,ep
+4A3lFNuHaD2PvujaNQIk62,Allein,single,0QHEufAmspAlRWA9gmQfzB,Puente,2020-12-20,6,album,1,False,3Sg4tL4706OqSt57PrVJgs,Tal Vez,0,1,2025-01-01,ep
+0LyfQWJT6nXafLPZqxe9Of,Various Artists,compilation,6QNUHnaSqsjshiU1e62VNW,Underpop 4.1,2018-02-28,21,album,1,False,0HUdNcPpgrxUzcE59zxQcN,Rompiendo Mentes,0,9,2025-01-01,album
+389mR7D4QuARspzfXmAk0n,Raulo Tejada,single,174lh0KuT4q7j0JmVoZHM6,Un Segundo,2018-02-01,1,album,1,False,6EhWFiXz4aaF09LJYwNJgM,Un Segundo,0,1,2025-01-01,single
+1Bz0I8J17Jz5Et7K3blvY2,El Gato De Salem,single,4k60C68oAqxyJVgaCJZyvl,Dados y Barajas,2022-09-17,1,album,1,False,7CzbTPbPyTMjuU4h9FAN3O,Dados y Barajas,0,1,2025-01-01,single
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,album,5UShRZzjmNW7KPXGXr9kIl,Nudo De Luces,2017-12-27,14,album,1,False,1TPCJRs5M0XSa74FpxYmhd,Abriendo El Camino,0,1,2025-01-01,album
+4Qn7f5QneAlMGtpX3JruCx,Velociraptors,album,2H1yT8bJJKnWSNWXRYsPuQ,Blisters,2019-02-06,12,album,1,False,6xSxJ2mI2Q7LUHMP7VnGId,Blisters,0,6,2025-01-01,album
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,single,7mzOgZ2yREn9VtOsf8zVp5,Yugo (Cajamarca),2018-03-03,2,album,1,False,1X2MEFLGn72W0GV5354XBS,Serpiente,0,1,2025-01-01,ep
+0LyfQWJT6nXafLPZqxe9Of,Various Artists,compilation,5m6Oa4QBFLww1NVzyv7wrh,"Caxamarca Hardcore, Vol. I",2011-09-01,14,album,1,False,5gp03uQWhRiumZWEfV0N3d,Seguiré,0,14,2025-01-01,album
+0LyfQWJT6nXafLPZqxe9Of,Various Artists,compilation,5m6Oa4QBFLww1NVzyv7wrh,"Caxamarca Hardcore, Vol. I",2011-09-01,14,album,1,False,6DpzQmpibnJ4xC0z4vl1Zy,Sigo De Pie,0,8,2025-01-01,album
+4thGUA5EkBysHkdrrupYnw,Latemckor,single,47MEh9dft6deymejTpG6fH,Te Voy a Aniquilar,2018-09-18,1,album,1,False,2nk2dZkPYTzYRFsLfKvkpD,Te Voy a Aniquilar,0,1,2025-01-01,single
+3IJgm6fAQMslQPgtMBAXn3,Znq2,album,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,album,1,True,3WGVvLni4obKsqHCIhHgY0,Chusheck,1,7,2025-01-01,album
+3ap2iYmIb7j3lud8kByx7N,O Happy Dagger!,single,2HmrROsIxLXzfDgBQdjObA,Life Is a Plague,2019-12-09,1,album,1,True,4skzgxYgUMzKSh0Xgjq4lN,Life Is a Plague,0,1,2025-01-01,single
+6XVQCKSZW3Y7CcMXaBavnE,Mutem,single,0ZPhdrDiN4kAQbD81KmWCQ,Bicephalous,2017,1,album,1,False,6fFCzEEGQ8kONMz9envQQY,Bicephalous,0,1,2025-01-01,single
+2gk2yj5FLea4m0X1ufa1az,Fargo,single,77oMzi8Qo9DrfXZitJYKD4,Discontinuidad,2017-06-18,6,album,1,True,2iP9clrPouxwyIuCq1s2Az,Cadenas,0,2,2025-01-01,ep

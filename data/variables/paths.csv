@@ -1,0 +1,8 @@
+Nombre,Path
+notebooks,/home/agr/Proyectos/cajamarca-rock/notebooks/
+train,/home/agr/Proyectos/cajamarca-rock/
+data,/home/agr/Proyectos/cajamarca-rock/data
+figures,/home/agr/Proyectos/cajamarca-rock/reports/figures
+models,/home/agr/Proyectos/cajamarca-rock/models
+variables,/home/agr/Proyectos/cajamarca-rock/data/variables
+env,/home/agr/Proyectos/cajamarca-rock/.env

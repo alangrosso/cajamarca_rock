@@ -1,0 +1,647 @@
+artist_id,artist_name,album_id,album_name,release_date,total_tracks,duration_ms,explicit,track_id,track_name,track_popularity,track_number,track_type,fecha_proceso
+0u7WJUfDGCULXnQemNELQF,De Acero,1pnwEuNbTS7L4FEFKgLmCa,2 - 0,2026-01-19,2,226363,False,5my7eLb1Yeu4DV6KHLn5jB,Canción,1,1,track,2026-02-01
+0u7WJUfDGCULXnQemNELQF,De Acero,1pnwEuNbTS7L4FEFKgLmCa,2 - 0,2026-01-19,2,239610,False,6SD8VKSDzOBNZpm9vC6fo3,Caer,1,2,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,40oxEr5edMTYgGJgDvRldh,Rayuela,2022-05-19,1,267566,False,3Zf1Vta2r8GskXLFbTnNBr,Rayuela,8,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,7nyded5EgqvsvaRYY9Pz3X,Señal,2022-07-21,1,248183,False,3bzL1ZjeZ0FfQa8cu9r7Jn,Señal,14,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,6OcVk4O3aHFSfvudJkgB5O,Burbujas de Papel,2022-08-26,1,212903,False,6e1VIdmvIfMgRPVoMUZxRq,Burbujas de Papel,11,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,078kLQuvnDyPvZkitgMqCN,A la Distancia,2023-12-02,1,196636,False,3DKCOHC8MxAiyUHG3QWmZ4,A la Distancia,11,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,3S01HuWlK2lTRDMB03wLtG,Cuando Te Vean Caminar,2024-04-26,1,202430,False,3KkfcoQTUexU2w8G6UgCI0,Cuando Te Vean Caminar,16,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,2IpFwWsOBhKLejIwPJ4gZ0,Espía Cósmico,2025-12-05,1,177500,False,6f5kt9xqW7OHKBsyWw2Eo9,Espía Cósmico,16,1,track,2026-02-01
+74Init4LokK2sCAMn6ne9Z,Nique,1X9GNntJ8vNbVDCLaD0QRG,Cja 6pm,2026-01-16,1,218428,False,0tRhVgwdkKpCd3S0HNrVns,Cja 6pm,12,1,track,2026-02-01
+40d55xF9d9qBalLsh1q9FH,Wardogs,6jYznJBXl9iZUCnEPvTtu2,Donde Está El Arte ?,2026-01-12,1,261560,False,73t6uL6fI4laokwQEszHS5,Donde Está El Arte ?,3,1,track,2026-02-01
+05NvGVY7KhnAJ7onr9rbEd,Hell Patrol,2eyryGenixfpemtLpSwkWi,Patrullas Infernales,2026-01-03,1,330812,False,4snFY7cVD6Vcn56DCwSlzw,Patrullas Infernales,0,1,track,2026-02-01
+0g1KBjQs5sbp5dhz9Gq5qd,KAZE,5oCJ32YnZDkGWdCFtGnhay,Luces de la ciudad,2025-12-01,1,286727,False,1ILuIZmxh3liEZvNtWrc1L,Luces de la ciudad,10,1,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,1TVtbsCvo1qmKKjOXdmrzW,Un Mundo Gris,2023-09-04,1,236253,False,3ojaMLOTt97Udzx8byWwsp,Un Mundo Gris,2,1,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,0ZnSxgVxzye5X8CAQCCEtp,Tormenta Cero,2023-10-01,1,320000,False,66H9GeeyACRe537AwdPChA,Tormenta Cero,1,1,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,0InrNsuvB0iWukAoYjKDY2,Mil Reflejos,2023-11-19,1,279000,False,5Im9Kpg9KksoDOa9RXTBL7,Mil Reflejos,1,1,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,277466,False,07zh9HiimMaXbrjlRVm4eo,Mil Reflejos,1,1,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,175604,False,5dGxtQMvCjilFmnVQrPafm,Manos Atadas,1,2,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,210613,False,24oXzzj0b6HHl6ubzJmISR,Primer Círculo,1,3,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,173786,False,5qEOZdSu7u3ftY2YcczEJJ,Mi Silencio,1,4,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,246493,False,5V5BBNjGeRQVivdii8wei0,Dominó,1,5,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,206124,False,6mat2Z02Ailhb8MtSQLldE,Roca de Sangre,1,6,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,206835,False,5tklQWvyS3di175gDQyYza,Al Final Sombras,1,7,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,320231,False,2PSMB6OTWUhL5tdLzRxbuV,Tormenta Cero,0,8,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,262306,False,4A6zfrAgsyvuF1sSAHEooA,Mundos,0,9,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,227546,False,5PkI7pyVigHczPqLGnHyDA,Tan Humano,0,10,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,36EXYd8jyYhkgcjU22F1vT,Por Siempre,2024-03-31,11,232518,False,6nFlrIDQIhac568N9Jc6Ql,Un Mundo Gris,1,11,track,2026-02-01
+4iaElszhAl7654QucTxld6,CanCerbero,40RzjWc9rTQwTfVfSu0i0r,Cerberus,2025-11-30,1,181533,False,3IU0gE8srEhhtkent91BtW,Cerberus,2,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,4wAedbQgDXrr6id1CdtgA6,Espejismos,2020-12-25,5,181213,False,4RBCHG6l39uF2ksX5VVheJ,Tequila,3,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,4wAedbQgDXrr6id1CdtgA6,Espejismos,2020-12-25,5,222226,False,3mbf8lj4tmHkGN0vTWdf71,Temblores,4,2,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,4wAedbQgDXrr6id1CdtgA6,Espejismos,2020-12-25,5,175666,False,2nE5lMv35aBtl6AT5tHWxt,Supernovas,2,3,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,4wAedbQgDXrr6id1CdtgA6,Espejismos,2020-12-25,5,169346,False,12gBPwwSPRX7rFzAyI925n,Café,3,4,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,4wAedbQgDXrr6id1CdtgA6,Espejismos,2020-12-25,5,176293,False,3zTGl8kp0SuG504ODsorIe,Espejismos,5,5,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,3cEgDfLt91nRekcLKqhhbE,Pesadilla de Invierno,2025-06-20,1,184327,False,2q2NqZgsCvOVKCGSbWh4IU,Pesadilla de Invierno,4,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,7ohDnTJdu5aKpmI2A0TBJp,Tulipán de Mil Colores,2025-07-18,1,206571,True,1rnTlPlbXBXB2GVtH7L5m8,Tulipán de Mil Colores,3,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,49n8UH10avRzqKPHMcdb6J,Pesadilla de Invierno - Slowed,2025-09-19,1,246037,False,6fBp8ha2yg04UWKMWynvq5,Pesadilla de Invierno - Slowed,1,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,184327,False,2rVCQ5aJ04LF80yAJOLgt6,Pesadilla de Invierno,18,1,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,197714,False,56z7RDlRwnyOhu9QAGp5Yu,Petricor,3,2,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,162857,False,2AEejNXuJIXZd3sADqkQKv,Comedor,3,3,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,206000,False,5ss9BR9f8Hv3w6ufVvh3L8,Flora,4,4,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,206571,True,5Qf80BWemOXZoBdJ1Mnonm,Tulipán de Mil Colores,16,5,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,190857,False,571ipwTXALVYfhA1ErvnD9,Melodías Rotas,17,6,track,2026-02-01
+0qS17a43EOnCF5OP7G9Msb,Da Forest,2Q6VEnSoWNsdguV7oL1EsV,FLORA,2025-10-17,7,217642,False,2mtFCQh53vdxZw35vY8EpU,Libre,4,7,track,2026-02-01
+7xtqfIx93rFeDgL5lLuLep,Just River,4QTV0LZnjEDrWzbN9aZyBm,Fotografías,2024-02-23,1,217812,False,7GVsuUGztDDBOD6KJfMeL7,Fotografías,1,1,track,2026-02-01
+7xtqfIx93rFeDgL5lLuLep,Just River,6I9AQgi9jJLGrBM5hSaG5g,Te Conocí Bailando,2024-10-18,1,196250,False,0c0vVeD9WKlawLBIBP3w36,Te Conocí Bailando,3,1,track,2026-02-01
+7xtqfIx93rFeDgL5lLuLep,Just River,0rmOqhp7kQfDdjIDpP0aDi,Círculos,2025-10-31,1,180000,False,5DRaD8TteqskWugqvZaBtX,Círculos,3,1,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,345750,False,2y7xbzE6HMeyg0uA451142,Un Amanecer en el Mismo Día,0,1,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,278250,False,35XyMG34pD1bRGWODfrXv0,Él,0,2,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,272625,False,3xGvr87Nc9KS1rblwhUyMP,La Ventana,0,3,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,351313,False,1zmGa5i1ZUgzredlDHkN6o,Si Pudiera Volver,0,4,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,240750,False,4JNTuY37EOXCz5Esy6EzT0,Pabellones de Hospital,0,5,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,195750,False,4NYyZHYvmxJtp0Bfyajz46,A Veces,0,6,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,186625,False,0BDVQwjxD8dYIA53vzgZ6E,En Cada Latir,0,7,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,329250,False,1QG6Soy3E6PIicuXiod3zw,El Infinito y Después,0,8,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,269625,False,3898wzqtFz1QqU3cHpNJAI,Bitácora,0,9,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,268750,False,1TGltk5umt27RLB1bX01LU,Cómodamente Vivo,0,10,track,2026-02-01
+5brESdomcC65uEoflwHsLQ,Jaime H. Lombardi,5zj3uSK7wkRNUFJ6jrcTIW,Nos Estamos Yendo...,2025-09-02,11,226000,False,1G2wuSrKDDlZ0V4Q5yopyG,Nos Estamos Yendo,0,11,track,2026-02-01
+3PKG1sbaiXNikyZxTmCmIf,Nocturna Tenebra,6f9YerimdWuh4wZQQcIMSl,Tinna,2025-04-12,1,350200,False,2kuCKcP4AV3GWJmXPPoeDi,Tinna,0,1,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,7Bqf6oooCE5hG9bAMh5W3E,(Re) Inicio,2023-12-10,4,223200,False,0RF8dvRDxfrOOR8no3fLGU,No es mi mundo,0,1,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,7Bqf6oooCE5hG9bAMh5W3E,(Re) Inicio,2023-12-10,4,128399,False,1ldCa3Qr1nsyM9vX73bGJj,Reinicio,0,2,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,7Bqf6oooCE5hG9bAMh5W3E,(Re) Inicio,2023-12-10,4,286200,False,7MChdHpgnns6fwyYEhzu8r,No necesito de ti,0,3,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,7Bqf6oooCE5hG9bAMh5W3E,(Re) Inicio,2023-12-10,4,223200,False,4ridmbv6okhAo8zO9lrxBQ,No es mi mundo - instrumental,0,4,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,219600,False,4uNEOiTsul2qhq2Gbqrlty,Inflexión,0,1,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,222600,False,1ooy82M5Grg0YCv3sI8QZE,Segundo nombre,0,2,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,234000,False,1HC5R6BqTusoXVWFrb4gXP,Otoño secreto,0,3,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,265200,False,7pfHdLsFdL26G20moxUYhv,Los peros,0,4,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,72600,False,2DIRZPLDDx5JHhC6hrzPRd,Cada vez,0,5,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,34JaLKGvEx1dmkDasOoqUp,Un poco de mucho,2025-04-18,6,72600,False,0Df4WQVoMgLh809eTVfosn,Cada vez - Instrumental,0,6,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,19DtGsHymGkl7F5wyHGLQe,Lejos de la realidad,2025-10-07,2,259200,False,0g86VJwNZxbfRLgQW9veUJ,Historia Perdida,0,1,track,2026-02-01
+7HnJkLkd93smFY3l1OmJ4T,Helaman,19DtGsHymGkl7F5wyHGLQe,Lejos de la realidad,2025-10-07,2,306000,False,6gxv1J5hyAdHrihf2QW93a,Alma Durmiente,0,2,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,372012,False,7ihneDQGeCJi8uiFerm9eZ,Sin Ti Sin Par,5,1,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,306175,False,6DF3ErLQ24gkexsR5aue8C,Lunar,12,2,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,235101,False,6NinIZWzydtzFCTk6MlFRg,Bon Voyage,1,3,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,282359,False,4FjQrrdV4APSFH8o29cOdE,Las Costillas de Eva,4,4,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,258350,False,0SsrMDC7dK0UePf3hLqdgg,Arte Es Amarte,2,5,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,224006,False,6wPRNFzCMJX2ldaWRnrfmv,Nous,2,6,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,269449,False,7Id7h2BThT6vTzj2YJLKft,Lágrima de Fuego,5,7,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,252524,False,680rA3TKGLUMt9Fo15m0fB,La Guerra,2,8,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,4ytgLpa7IAX1l8q1CnD8wq,Haux,2022-01-15,9,292853,False,5WshpjlYFCGYMuSLZ08Xvn,Hit Heaven,1,9,track,2026-02-01
+0SKGPBbqZ1YRb6BIMfwCm1,Perturflacos,6ExMQ1pQhFDZ69LQiJgM6B,Danza De Venus,2025-09-07,1,255424,False,4bXDkOQPMmPcq5mlHRktdL,Danza De Venus,6,1,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,52PMggdWSVIR81KCNQabXy,HIPOTERMIA,2024-01-26,1,212544,False,7v5Tgsq4HEp1nIjHXsy07N,HIPOTERMIA,0,1,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,2ClzCxzQqyfYK93syBAmr6,Purple,2024-05-24,1,280271,False,0Zes3dOY1fJ46Ggj8ihBIm,Purple,0,1,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,7LGfPs1KnLgSjDTHY8vjwa,Redemption,2024-10-18,1,183815,True,2hUcTyErBW88vFMGAh6ALW,Redemption,0,1,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,320167,False,7MV0PTBpiTsjRUa0CWSiXw,Blood Runs,0,1,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,183765,True,4ca73dnU9XaaQbQ1gUKWWG,Redemption,0,2,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,296138,False,6R4Zx1O6XABUDDE17OcBfS,Light of Hell,0,3,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,283114,False,5OFbdG3e3UJV4LxEfMe91d,Restrain,0,4,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,232138,False,7iAPhqFKtR8f3pnDdOw3JY,Blindfolded,0,5,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,192074,True,2LyYJDMIflWzucdaB9wKoR,Bullethead,0,6,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,350965,False,2B2beqMuniDzOPSQS25n2C,Primitive Mind,0,7,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,212480,False,0xbxEm49ysvVr4saZz0wV6,Hipotermia,0,8,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,289436,True,6hh6EysV0ofkdeGGR3qrPR,Sacrificio,0,9,track,2026-02-01
+6XwYJJPibotLLxUIP4URWn,Irrational,4kUA5inUa58tNTJ3BG1vtg,Primitive Mind,2025-08-22,10,280271,True,7h02CiXzknDshRDibyvIUf,Purple,0,10,track,2026-02-01
+7nGi1558wtK1DAgGfmcdeS,Existencia Infinita,6yxeJ5qJ3yaoHesnV9Tlsw,Gandalf y Saruman,2025-08-30,1,205312,False,5vD05XAaD1FQOtvA5ik7Oh,Gandalf y Saruman,5,1,track,2026-02-01
+7nGi1558wtK1DAgGfmcdeS,Existencia Infinita,6XQkYFGsYY8aS9AsctW4St,No falta mucho para mi apocalipsis,2026-01-23,1,204437,False,6a1fCJpBuwliGkXZZ8523T,No falta mucho para mi apocalipsis,4,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,674M1gBS7sobEgMkcxVfbi,Volver a Nacer,2013-11-11,5,89233,False,7Bo4ftIQUhGlKKfOHWdWfd,Atacan,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,674M1gBS7sobEgMkcxVfbi,Volver a Nacer,2013-11-11,5,174700,False,1pf4jVIEDBcUP2cDAqumeR,Historias,0,2,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,674M1gBS7sobEgMkcxVfbi,Volver a Nacer,2013-11-11,5,202466,False,1GZ7Wc8pcGBoNLnRY4IZ4V,Mi Lugar,0,3,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,674M1gBS7sobEgMkcxVfbi,Volver a Nacer,2013-11-11,5,126480,False,3qiFosJ5fZ9FRbeTuD2bMo,Volver a Nacer,0,4,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,674M1gBS7sobEgMkcxVfbi,Volver a Nacer,2013-11-11,5,142706,False,24vRT1PngbQX24ZMY70eje,Cierra La Boca,0,5,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,179012,False,48T02EfvdHGYOMpVnb8agz,Retorno,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,161167,False,2yTJ9zJ7BYoFb57ZUJcyIZ,Destrucción,0,2,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,114943,False,6c8P2pc8smOZRQsEGsG6zW,Inconciencia,0,3,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,118820,False,6V0KO2jIePVK4T4YbCwmLh,Amanecer,0,4,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,94958,False,6hUCW6u4OheudSiGdiIGSY,Sentimientos Oscuros,0,5,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,96078,False,0k9lnzxDBNkMfBB9XvE78Y,Contratodo,0,6,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,188016,False,6hcAlnNmY8HoIvrlBTxU8f,Reacciona,0,7,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,175207,False,5ySgfrnfvd3dUYqAOqxVqz,Demonios,0,8,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,124641,False,0BU1FYWQl0w7wjJdeXMydb,Más De Lo Mismo,0,9,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,15R17usMQf19KIUWdYeGNf,Sentimientos Oscuros,2017-09-16,10,168716,False,3shVlJAgh9dHV5NAteRoub,Sin Salida,0,10,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,3nnWRvs31QFrTQE3GWJpxW,Desafinados,2018-09-28,3,114641,False,388gvNywVbdRRCYwhTXV0c,Sentimientos Oscuros,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,3nnWRvs31QFrTQE3GWJpxW,Desafinados,2018-09-28,3,191915,False,3gSvywuJljmIzLmmfymqcu,Demonios,0,2,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,3nnWRvs31QFrTQE3GWJpxW,Desafinados,2018-09-28,3,233464,False,1s8tBa2Jz23U11t1U5sKW9,Retorno,0,3,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,88057,False,7mPjiKKPUmcXfNC1iMyyWX,Abre Los Ojos,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,153650,False,5bOEbYc7gbgRIicPA3vTuU,Perdiendo El Control,0,2,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,187442,True,6NYcPCXASbShVGO0EVPTCP,Mundos,0,3,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,206246,False,2cseheiwHdLfstfWLWdLae,Bajo El Agua Y El Barro,0,4,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,154693,False,3yfNtyKVAGwL3pqp7X4EqA,Cinco Minutos,0,5,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,1XEeb8hgGqgvjX41cJ7vnh,H T M,2020-07-28,6,170693,False,49LFY6U8g36lk6lwwVkh78,Treinta Segundos a Marte,0,6,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,2W3ejavYIxz6SUZ7G8wcWo,Enfrentados,2024-09-06,1,165888,False,06wgBoq49ZFKJYIrlOzpS9,Enfrentados,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,4mhxW5bWWY5xZ3ScYJTijn,Ansiedad,2024-09-06,1,103125,False,3o0ut3LM6OzuTktR0dahbB,Ansiedad,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,0jkUy1bNuPJtgbLNxPSH3l,Una Y Otra Vez,2025-02-27,1,165413,False,3YZ4CajNVeApOtMUP5eFnf,Una Y Otra Vez,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,3zW1ncIVdehcAVJbEY5n3G,Dolor,2025-03-27,1,193781,True,2LxNAnzfw3M4GC2MzSXFwU,Dolor,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,103125,False,0NlEQvCPH0VJym4MD7J33H,Ansiedad,0,1,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,165413,True,2SMz8aZrfRsczEbbBFOJT6,Una Y Otra Vez,0,2,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,146709,False,5QAKhiu9FxnISQnm27MmqP,Despertar,0,3,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,149781,True,687OWk4QvCe7AvgF1cvq4N,Cuantos Mas,0,4,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,164245,False,2vo5BUL9tnuZaj5Rc8zL7n,Lejos De Mi,0,5,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,190357,False,1LqlPigSCMZCKlEW1ztf1G,Oscuro,0,6,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,160759,False,2pPNc3wNZIp9BsLCr8qTRp,Signos,0,7,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,165888,False,0yavSka0qhlBrIHhXTj9eq,Enfrentados,0,8,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,108864,False,33i87vknxwDT7J84KMmBBI,Silencio,0,9,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,193781,True,4bXFdUX2LD5Adw4PEikM0m,Dolor,0,10,track,2026-02-01
+3qtJga5Den3VUN5y8XrryB,Eterno,67yZSSXuLQHkp2dqKuWQL8,Nada Es,2025-07-25,11,30869,False,4ziI4U3WJIgQEESNvPNjOP,Outro,0,11,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,1kuhVDPEB9TI5gHc3BCUGX,Absenta,2017-12-22,4,354068,False,2BBRMZPwg3PisqWK8931ke,Demonios,7,1,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,1kuhVDPEB9TI5gHc3BCUGX,Absenta,2017-12-22,4,241800,False,1npvE7sAyERjIh38ql19MG,La Chica Meteorito,0,2,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,1kuhVDPEB9TI5gHc3BCUGX,Absenta,2017-12-22,4,245915,False,4yJtMKRPGb396tlQAACVrE,Feel Full Felt,0,3,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,1kuhVDPEB9TI5gHc3BCUGX,Absenta,2017-12-22,4,370050,False,3AYhHD0W0ABZYEJUEgAr7S,Demonios (Acústico),0,4,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,6G3M6nQyHUp1ZifCUevfGs,La Nueva Ola,2019-09-14,1,330919,False,6PXUzt2guHV8fg90ZVGbRf,La Nueva Ola,0,1,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,502Sfa8QHhauyzwjD5yFGb,Olvidados De Dios,2019-09-18,1,198326,False,2SJM5xj1YU8pnqU59meflE,Olvidados De Dios,0,1,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,242494,False,0BPWE1Iz4lMKxtJI3421jg,Feel Full Felt,2,1,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,174435,False,3UkzehUOlx4IQf2ej9bhVM,Fiesta En El Hoyo,1,2,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,330919,False,2jyXSBPPwK2rEGO5MLIY29,La Nueva Ola,3,3,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,239429,False,7rA2J6C15bTKBUuwDnB5PS,La Chica Meteorito,1,4,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,215577,False,4OY6S4HaTkTlu9bHThpTRJ,Una Vez Más,3,5,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,351705,False,4du2pGXTzcAXgf4H1fl3If,Demonios,2,6,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,292656,False,2NTfgc9jY2jxUh207xKOHd,Ermitaño,4,7,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,2W8tLWboc3UMglV9h6LqWP,Fiesta Caduca,2021-12-12,8,198326,False,7dC0f3qM78nNYdZGy19Bly,Olvidados De Dios,3,8,track,2026-02-01
+2WwF76QFx9sCoKnOMwt9No,Absenta,4GiNatNWIciwtN1yKPQX8T,Efímero,2025-07-11,1,243000,False,6rKQ8WCHpnFUQnmzKmKy7q,Efímero,4,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,11CeQN45w34H2EJzVN1umG,Obsesión y Arrepentimiento,2017-10-21,2,236544,False,1Q92AgMmldhgdHkxYRe929,Obsesión y Arrepentimiento,0,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,11CeQN45w34H2EJzVN1umG,Obsesión y Arrepentimiento,2017-10-21,2,69826,False,05P0VYqThgmQ3bRiTAe1XT,Nota de Voz 24,2,2,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,2fOt8EzlGFvo5IUmhY4ddh,En una Celda,2017-11-11,2,301568,False,7rtrlyLX6uLB1rF6IzKxIz,En una Celda,3,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,2fOt8EzlGFvo5IUmhY4ddh,En una Celda,2017-11-11,2,141888,False,0UZkMxWfxoVndcR3CWosyt,Señor de las Tinieblas,0,2,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,5kPGxjWcdXqmcNsERlAQrT,Un Último Destello de Luz,2018-02-24,5,175893,False,1ovZVGl83MZ91YotA5VXtD,Identidad Hurtada,1,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,5kPGxjWcdXqmcNsERlAQrT,Un Último Destello de Luz,2018-02-24,5,247040,False,3vLPNev3o8mAEmeIJ79TAT,Hoyos de Venus,0,2,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,5kPGxjWcdXqmcNsERlAQrT,Un Último Destello de Luz,2018-02-24,5,236544,False,49qBg5LFON0yWNd4Fk3K4e,Obsesión y Arrepentimiento,0,3,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,5kPGxjWcdXqmcNsERlAQrT,Un Último Destello de Luz,2018-02-24,5,244053,False,1xmDmM1lyugruB2C5hS4eu,Héroes de Sociedad,1,4,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,5kPGxjWcdXqmcNsERlAQrT,Un Último Destello de Luz,2018-02-24,5,301568,False,5y33qAyJzMVLpgn5q6lZzd,En una Celda,0,5,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,3WbzOHc9N8munevNcyY7Pt,Dependientes,2018-12-28,2,175250,False,1rK74mofHE2B2wIGtJ4Njd,Dependientes,2,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,3WbzOHc9N8munevNcyY7Pt,Dependientes,2018-12-28,2,179500,False,0dWhUeaTDOubVEZQftN5M0,Dependientes (Mix Alternativo),0,2,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,55oPHobqMWfYmalzJCrQgr,Escuela de Arte,2019-09-13,1,243000,False,3NNpZ84JXNDQw3bAyWBj9V,Escuela de Arte,3,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,3r2LSgBRRv1pdz5Razi450,Hábitos de Alguien Infeliz,2019-09-20,1,279750,True,0LzyXUfhs3apq2A4knahfe,Hábitos de Alguien Infeliz,1,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,4vLmZsdH3JxvnbAF7RMlXz,-i-de. A,2023-03-05,1,244536,False,2dng6xpKJSXwJL4SwxxPiE,-i-de. A,1,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,6ihP36tmzKtYeSaloo1rxz,Un Moribundo Acaba de Sanar...,2023-10-01,1,366453,False,74wqXWzWdv1ryBse5lW4a1,Un Moribundo Acaba de Sanar...,3,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,3f54UtKqzfz2Sq0x9Vmfbe,TESIENTESPARTE,2024-03-22,1,103193,False,32yqLyX6KPv4A6K6cDIykc,TESIENTESPARTE,1,1,track,2026-02-01
+2UcM6oFqGKXZCX1oImrLYY,Tour 18-A,52vZdQlT1GU0OphhJBXqW1,Era del Desastre,2025-07-04,1,294248,False,0mcDwhclplZjNLWw1ioEHV,Era del Desastre,1,1,track,2026-02-01
+26f0H426Jpzup2e4PocR46,Everens,3snfiUFYwaWmio6L0S62lr,Eco,2024-03-01,2,227400,False,2MT44eF8lnCLSsshxQWzxj,Quisiera Seguir,0,1,track,2026-02-01
+26f0H426Jpzup2e4PocR46,Everens,3snfiUFYwaWmio6L0S62lr,Eco,2024-03-01,2,356400,False,53g0FnxpOi351wcSKUAGTa,Culpa de quien,0,2,track,2026-02-01
+26f0H426Jpzup2e4PocR46,Everens,1I32v3JRiwwkNvwFyszrJ0,Tauro,2024-09-01,1,277421,False,4rDuSG2QtK0SvP8oKvspTm,Tauro,0,1,track,2026-02-01
+26f0H426Jpzup2e4PocR46,Everens,2MQtNnki8XXF5NyIog9CxT,Multitud Ciega,2024-10-06,1,210739,False,3sSGRNfr9L4LkNPJxjM45g,Multitud Ciega,0,1,track,2026-02-01
+26f0H426Jpzup2e4PocR46,Everens,72ts5OtQ8c34iosJjiJW9v,Imperio,2025-05-01,1,221199,False,2r540YkYdnXhkYVXEHzR8k,Imperio,0,1,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,0ErrQtQH4IUURcdujdbBjH,Plano Lunar,2023-07-18,2,261492,False,2W8p0nb8ZLJFnfXpCJjxgQ,Blanca,0,1,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,0ErrQtQH4IUURcdujdbBjH,Plano Lunar,2023-07-18,2,329079,False,61fyVCqXbGEna4ISLNORPB,Soledad,0,2,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,0OOVsO6ZeqilZJsVA5efuv,Plano Lunar,2023-07-22,2,190000,False,3ueus2UHYR76gEnwB3L6PD,Amar o Caer,0,1,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,0OOVsO6ZeqilZJsVA5efuv,Plano Lunar,2023-07-22,2,100700,False,38JsSnhwsTjqFHo6Lz2whX,Suspiro,0,2,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,316000,False,5vUCa6rxLdy2GJUdAqJImH,Así Está Bien,0,1,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,271672,False,2aZAoRigXcqoKVvPStK6KE,Intenciones,0,2,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,248800,False,2Tg5DiXfKZFO70ipoxOG2A,A Orillas de Ti,0,3,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,211000,False,2Ve6n20n49V1hnhUdBLU3W,Uno & 1,0,4,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,367000,False,1fCaWSasteT3aH4Zgq8jdm,Vacío,0,5,track,2026-02-01
+2dFrxp6wj9oDubma0AbZVT,ANNTH,66FSoyZWSIYEO59jfuoQkf,Cuando el Sol Regrese,2025-03-18,6,252130,False,7BtrC7tKHZc8nUUphOK9G3,Cuando el Sol Regrese,0,6,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7GY7nBjuWJWLG4VxVr4xO3,Eltiem Pono Esloim Portante,2001-08-28,4,544391,False,6u7fnJmqxHNDVdAwMwVTFD,Libro Amarillo,0,1,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7GY7nBjuWJWLG4VxVr4xO3,Eltiem Pono Esloim Portante,2001-08-28,4,305658,False,4Mgm9ndMXsWW9f3CuT7F08,Al Mirar Tus Ojos,0,2,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7GY7nBjuWJWLG4VxVr4xO3,Eltiem Pono Esloim Portante,2001-08-28,4,442540,False,4pBuUy5MomdIdfcC3pRqwA,Bajo El Agua Y El Barro,0,3,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7GY7nBjuWJWLG4VxVr4xO3,Eltiem Pono Esloim Portante,2001-08-28,4,290664,False,21RZombhx4rqlanJ3QezyF,Espejos (Acústica),0,4,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7wJhvGiNNvS2u81qlbQJFD,Cerca,2005-04-29,3,236120,False,0VgpkzocMkICKuQjLckBvW,Cerca,0,1,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7wJhvGiNNvS2u81qlbQJFD,Cerca,2005-04-29,3,282409,False,1JDeoXgetc8lKclgy6Kpzy,Sin Saber,0,2,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,7wJhvGiNNvS2u81qlbQJFD,Cerca,2005-04-29,3,185103,False,3ILpHLqhghUt8vrBoROTjR,Ver,0,3,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,365078,False,2uphCcgiuDT4YfrmObmAjZ,Espejos,0,1,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,253747,False,4IjP7SXhZK5sx8MCZ0DEvt,Sin Saber,0,2,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,317480,False,4QxUAd7Wt3OkR4A6xnsI5M,Libro Amarillo,1,3,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,269949,False,2rMJzxqICwQdg0G5Ys1Tr8,Al Mirar Tus Ojos,3,4,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,298810,False,40XglenCmC0p4LydDKvh0Q,Entre sueños Y Voces,0,5,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,56163,False,0Mbnz7O6jWTJrODzshr7k5,Interlud,0,6,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,317811,False,0eO3ZzdlGAcql30hrVtWLN,Bajo El Agua Y El Barro,1,7,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,223643,False,1q1vGg6W0bDyvT44e4eB8k,Cerca,1,8,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,310079,False,0yU1sZ0fZw2otELZImHsBD,Déjame,0,9,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,195674,False,2p7X6jeQaBrEy2tvyZXR6L,Ver,0,10,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,69hZe2C9ErlrRIFf2Lsvkz,Espejos,2015-07-15,11,478865,False,5wOKnp1LsAogQJNm3DEKp5,Viaje,0,11,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,232199,False,0M2n1Y7XrmQio63aYwGbjJ,Verdad,0,1,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,343934,False,7c7rhVUSaI6MI7lP1l67qN,Silencio,0,2,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,264243,False,50CJtpVlD8qr1Dyf5NBa97,Diferente a Mi,0,3,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,367223,False,6YVIpZ53aGQYhioyg8L09N,Al Volver,0,4,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,5GJAHG2RayPVvdcdPiujX5,Volver,2019-07-09,5,262478,False,32SfU1ntOhT01IkOHo8beD,Despertar,0,5,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,6OEgkPPZPbj5BonsyOR8Zv,Max,2025-03-10,1,282127,False,3uu83vGeW4XUY4kJNB2dVH,Max,0,1,track,2026-02-01
+4itR4NjgjNWc6fL5xZLKao,Colapso,16JNecrPonW9CrnTzt75OA,Golpes,2025-03-10,1,220500,False,6ExUclSs2B1GQ52YiAncyr,Golpes,0,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,1eeub6POakpWrotWR8hyHC,Iluminado,2023-07-12,1,508787,False,4fjDZJ3eTDvq3J5S8RSKqO,Iluminado,0,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,6TfNDBZ8qCPILkS71tYlf3,Oscura Obsesión,2023-09-02,1,262686,True,3FLsnhirMowSGgenyESEUv,Oscura Obsesión,7,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,6Pmz0vp0HqG57ueYwYkQP9,Fortuita Espera,2024-01-05,1,234722,False,7sHNPkFEK0lNgMUNzQdRbS,Fortuita Espera,0,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,31WpL5wYiI5JqsspCnZoLJ,Victoria,2024-06-15,1,259777,False,26my2kGOrRUXcpU5AwNSsV,Victoria,0,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,18g1vt6rEbV14bDx7Z9nNi,El Viajero Perdido,2024-09-13,1,316074,False,4I7KBKcAJTlySHkHHxfAf3,El Viajero Perdido,1,1,track,2026-02-01
+7pr1LHAky7whXPwYsZQtME,Hékvba,4UL6m1if3ouUlG3sR2MHZx,Fantasma,2025-02-14,1,251807,False,0SssmibNqX9bFwttdBNSdW,Fantasma,1,1,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,7FI3sUvu4PoA6E32s60kZV,Keep it True,2025-02-13,1,207541,False,3ZcxesFOUENBeaztP4QuhN,Keep it True,3,1,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,3szJ8GNQfHnDTlI1eYHNhb,The Eternal Zero,2025-03-27,1,251929,False,0m3zw62rOFZ4UnIniYuZka,The Eternal Zero,5,1,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,208736,False,7B0IumyW7mzoaHpsO9vWtC,Nightriders,11,1,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,197350,False,0P0jM1hOofqySBUhTJk1n0,About Rock and Roll,11,2,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,251929,False,5EPtsGTO1JySgt1Xb18oyt,The Eternal Zero,14,3,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,172600,False,4mBgNDm1MoAvVVwywFCG7u,Hail the Fire,7,4,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,363913,False,619kf7n1c6XBBSqmXBiVTE,Epitome of Evil,7,5,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,226295,False,2U1vwIUqnplgsUFUIaYr3e,Echoes of the Underworld,7,6,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,268326,False,4S5Inidc65ij8ZJhI9GEkw,Ready to Explode,6,7,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,207120,False,3UgQsEMGpYdrJ3IcoHB1Gd,Metal Machine,7,8,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,170183,False,14jkxsmiL6pjxd88l3HCC2,Hyena,6,9,track,2026-02-01
+0IDdCCKqdNJo3zwDNsnerG,Hyena,2K6NJUW9fORpKCnrwOzTfu,About Rock and Roll,2025-04-25,10,207541,False,4k3HyZmFf3DQEzS97OvyjW,Keep it True,8,10,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,198199,False,3IriEjupYmwMmGwMKrXNln,Abre Los Ojos,0,1,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,151027,False,0q9iTeyOA8smxmnktMI6zu,Agresión,0,2,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,170346,False,0TLznHF7anQ5zFFEiyDCJG,Criminal,0,3,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,160046,False,6Cd0d1SbYVd9EXmP6M3OCo,Cual Es El Sentido,0,4,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,148257,False,5VToVG0ZY1hW3Nbh3qdyrx,Furia,0,5,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,141064,False,1ZXo4ETlb16yBrmMha80YH,Nueva Actitud,0,6,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,181179,False,6dHPODJ6tx0eQOuWPTu6ys,Siente,0,7,track,2026-02-01
+0r6zvZrWeSaewuToip4F8q,Azote,0gQ29BIx4wYFC9IGSvZk3B,Nueva Actitud,2007-10-01,8,164554,False,5E0kNwznjUEdsJx0s68yjA,Furia - Extended Version,0,8,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,166874,False,0VR1k1Ns9hclncAwEvd8lm,Matando El Silencio,0,1,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,256234,False,4v0JlRt1CweNMRknJ2AIR6,Sara,0,2,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,249000,False,2AC6TxJac3AKM3v1TqmUbG,Tú,0,3,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,248666,False,1jtOvbE5d2AhXZTSyvVMq0,Yo aún Te Espero,0,4,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,190467,False,1l4Q5aGs3xHABQVN3So3iS,La Palabra Se La Lleva El Viento,0,5,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,174624,False,2oSfvwQVEzyhYK03IVpTuc,Amante Mentira,0,6,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,167172,False,64TRZxsh7n5ybC561y1IJd,Sobra Un Poco De Amor,0,7,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,154758,False,4ckvmbV36weVToaxZGHCUJ,Abriendo El Camino,0,8,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,258857,False,4lo7BBBTKE6UW1KRRyxKrt,Aun Puede Ser,0,9,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,174545,False,5ZdBfn4bl7jBO1O7b7tGDO,Llamadas Perdidas,0,10,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,167000,False,0VcXDonD7tTq684u6CM8ck,Rebelde,0,11,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,251750,False,2sv9snmV8homgiFQm3Dlbg,Vuelve a Creer,0,12,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,276280,False,2bQFa9L073y4aqekJNyg5c,Iré Por Ti,0,13,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,6cgvdObwBQf3nbXOp3oNyZ,Nudo De Luces,2023-09-22,14,221760,False,4QYEWsTOyDZ5btU8PhIZHS,Indomable,0,14,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,7poTR6reVM5nuLZGTK0cAc,Dama De La Noche,2024-05-13,1,213000,False,0Hhlx9LakkeHMLQebUkeps,Dama De La Noche,0,1,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,30W9KWZq0Gj4YQPdCZtQLm,Siempre serás mía,2024-10-17,1,210857,False,3ta8n05V5VROe4v8fENEaC,Siempre serás mía,0,1,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,3F0D3GXXZ3T2Je5qE8235p,Mi Novia tóxica,2024-10-17,1,209000,False,5fyw6N47A22SFNcURC07OP,Mi Novia tóxica,0,1,track,2026-02-01
+0ZYZjOoVDd8xWPYKTiUVNS,Franco Hamilton,1EtY2oU9uetpq50xX8Mzjd,Júrame,2025-01-29,1,239000,False,1QbIZr4GTAjU4kCS6Q0jER,Júrame,0,1,track,2026-02-01
+7iqoRq37T7pMLBOSPl6ynt,Lulium,4NMMmjrUxtjZ7BMIxEhhyl,Atrapados en el tiempo,2024-01-26,1,214666,False,5qqDrzCt5aCXtszSRgK2ev,Atrapados en el tiempo,2,1,track,2026-02-01
+7iqoRq37T7pMLBOSPl6ynt,Lulium,4uEZVIRekRZ2juzLlAOCxr,Bajo La Luna,2024-07-26,1,184500,False,1RpvTR5OyogPUcUbqlrImE,Bajo La Luna,3,1,track,2026-02-01
+7iqoRq37T7pMLBOSPl6ynt,Lulium,3vZzMuvoiadDj80qtxuL6Z,Euforia,2025-01-10,1,190188,False,04PUXRPrghpzOEZPVoksvD,Euforia,2,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5PbQNeJknjiP4TmPYeXNxW,Perdida,2022-09-07,1,272586,False,76py9kTkIj9EHaAANEatgr,Perdida,0,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,1nOvSrhbSrZw8IjxpAFdBT,Ojos,2022-09-08,1,281416,False,123nWyanaFlgLPFwCQKs9b,Ojos,1,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,02GuUnAcLIfcLNXzuPLr7E,Intuición,2022-09-08,1,239480,False,1iHXEFuWdffUapyLxvHE70,Intuición,2,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,3il5hPpZJSPSnLh3HqumYl,Alguna vez,2023-12-12,1,341346,False,0mydBXBYmHqsw8Cx75L8kP,Alguna vez,3,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,86047,False,2wL4H9fIcYJkgQOKnHWYxE,Intro,0,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,267964,False,01OBNkeEAMNp3Yq3GICdnG,Escapar,0,2,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,264672,False,6oHmhgVJ3wUzOfCsEshSNE,Ojos,0,3,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,239815,False,59mAUFNyw7L7HGU0En1ODY,Intuición,1,4,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,272741,False,5to1wAUT0L5NxcA7PdS6gK,Perdida,0,5,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,337867,False,2pDBdbmAhYYBVkf0BnAR4B,Alguna vez,0,6,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,303490,False,67fFPYS9VbMjaejH1AuOpG,Adicción,0,7,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,7MZ3FmclMFaKrzcLQcZgfq,Ignición,2024-01-01,8,286589,False,3it9qLfaAHMixkyNHJx1za,Rock para el abuelo,0,8,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,238000,False,0ztdpVM2urI1akQExW4csG,¿Dónde estás?,1,1,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,225695,False,2icDqHfHFaakyKwM95w0tk,Talk To Me Like This,0,2,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,299521,False,1sNgbNkNeFz2vG9YyOCD5z,10 Besos,2,3,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,244001,False,7IA3TyaOYTS8FLlQ3bXahX,Galaxias,0,4,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,285750,False,3NpdMPY6HU6HWxp9DNI6gi,Inframundo,0,5,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,350000,False,5WlDbdn5Ira5z7xDygd11L,Ruta final,0,6,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,210250,False,6pRg2iDfogfFHHx8qBo670,Súper día,0,7,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,177000,False,0qAwB2iWxu5qdaZe5t1Cqm,Caminos,0,8,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,375250,False,5qdEjetqiU2bnIGhyTfW6d,Planeta ácido,0,9,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,352250,False,7dY1Oa33B9fzwCtaohP8G1,Revolt,0,10,track,2026-02-01
+7lCB7RbM9rIRra3F74y2Q4,Flaming Hot,5YRHVBd7d6ZeVJ0krkgjX7,Donde Viven Los Monstruos,2025-01-13,11,195750,False,2nEOlwvGIvAbPF2335a6QX,Amigos,0,11,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,4lv8QBSt7yl1MjpcSUCLZk,I FCKIN' HATE TO FCKIN' HATE,2022-02-14,1,128772,True,6pSrZnOoGnmwbhEpZEPZdl,I FCKIN' HATE TO FCKIN' HATE,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,1bESTtaBnySUjQjAhnxtrC,3 DAYS,2022-03-01,1,208033,True,0oOU4G2KkgPCMuAtmtzRrn,3 DAYS,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,4crBo2SqkNUx1RUjKot9Ln,Oh My...,2022-03-14,1,130103,False,2396rBgPul40MkMxdH9QWB,Oh My...,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,67xywhE9s87l83IIbgm1Zl,I didn't mean to hurt you...,2022-03-15,1,121590,False,5e8mh3g5CcCSxeYNRthzJH,I didn't mean to hurt you...,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,64SqYXgsx42TCT1kC9VYIh,SAKUGA MODE!,2022-07-01,1,124605,True,2MV5cEFyCmG66lkEUZW8k3,SAKUGA MODE!,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,12zq4pmwLnR80G4Ep8TJ1T,sorry I swear this is the last time,2022-10-25,1,261672,False,1V84Fn2fqYZLPhNJ9CenB0,sorry I swear this is the last time,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,0mH9o6VpftIAWt2ssvDcvh,Vos no sos Patrick Bateman!,2023-06-01,1,114675,True,5CeXT5VkD2NNzfkv8p5MtA,Vos no sos Patrick Bateman!,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,3mUa1H0jBjkT1PvzHnkOJF,DROGALCATRAZ,2024-11-01,1,354953,True,07pRfl9ZRGN0a8hQCISNOi,DROGALCATRAZ,0,1,track,2026-02-01
+6r2cnFnXAtc1tn1SjSfAhv,Arabicsativas,5WmHQOfvJdAggNqvqYWRuJ,CyberLink YouCam,2024-12-21,1,201004,True,6VgHSIDkjZqZk1H3ph14Gi,CyberLink YouCam,0,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,2oW471WwkZEGibB0v3dx2f,Un Mal Necesario,2020-09-16,1,232538,False,13d9mBA6vHICIzqYVZMmhL,Un Mal Necesario,2,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,33ljHsqx1KS4fZVJGlO2R7,Qunqay,2021-06-24,1,309956,False,4m98h0pGdnkeBWkR0Dnu0b,Qunqay,2,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,1JtcNOx0nKO58UvoNJyf0G,Yanakilla,2022-12-02,1,228650,False,1DuS53aMxAHPxuxU30uGti,Yanakilla,2,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,5lMfIf0OrnYNNNCiNudFQ4,En Vivo o Muerto,2023-07-11,2,213408,False,67SMeiaM62ofzRx14UmwGr,La Balada Marsupial,1,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,5lMfIf0OrnYNNNCiNudFQ4,En Vivo o Muerto,2023-07-11,2,295041,False,0itLODUGVrL75x7DN5Sq2j,Obtusa,2,2,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,258n3FcZpMn8W8mZxoDBOJ,Espíritu Errante,2023-10-08,1,294179,True,7I0axLnaT9IWLVRcOwxFRN,Espíritu Errante,3,1,track,2026-02-01
+2hf1SkBipOW691mQPQAFLq,Los Canyalues,3SkyqJ34M9C9QjiPTfOTGP,Volvámonos Más,2024-12-21,1,252278,False,56UzZIrSruqWhSx0Ch8EW5,Volvámonos Más,4,1,track,2026-02-01
+7A7tojpdSmRMHXbD46l6Vk,Alex Incil,1LLSK3CPWrrtmk8NN5cDqZ,Belle Mort,2023-11-28,1,340320,False,3aNO0OjZOhYMyc90szly70,Belle Mort,0,1,track,2026-02-01
+7A7tojpdSmRMHXbD46l6Vk,Alex Incil,6l1ymtama49XXkPSttJolx,Réquiem For Venus,2025-01-31,1,366004,False,5Db14hAg5gPbMG39FxxJtP,Réquiem For Venus,0,1,track,2026-02-01
+2eRwOm9evXAPhvBPBL8usg,Lycan Force,2c6nbLUBeVLHqpdIgvp05V,Ron del Ron,2024-10-14,1,245389,True,1sNvwK19oYhcwFNzWgqGVq,Ron del Ron,0,1,track,2026-02-01
+2eRwOm9evXAPhvBPBL8usg,Lycan Force,00k4Ysic2lcHKDkug0xQCt,Diabla,2024-10-14,1,203896,False,4D2lOMkfZjNcUd2GJ7tIpb,Diabla,0,1,track,2026-02-01
+2eRwOm9evXAPhvBPBL8usg,Lycan Force,2NdvfArRVlBGYazaaMognd,Aire,2024-10-14,1,164500,False,1ZKcp4577iorXem9zXlMlz,Aire,0,1,track,2026-02-01
+3KiIdZ8MrNL9OPKlJLmWkD,Bandera Negra,6KIlU5lBv99tiqa8hifPTe,Granadilla,2024-10-14,1,197000,True,6yV50T61MaFO2maobG2In5,Granadilla,0,1,track,2026-02-01
+78zkwFRyrCKKkeiNItka0E,D'stierro,1MyxGU6wCo10uNV4pRcq68,Destrucción,2023-05-11,1,230560,True,0t6ZKw7WMKvzsyk3FM99aV,Destrucción,0,1,track,2026-02-01
+78zkwFRyrCKKkeiNItka0E,D'stierro,0cb4nocsYcjw1fPDLXlrID,Oscuridad Mental,2023-06-30,1,248853,False,1vknGVlTMguN3yNYgvTdll,Oscuridad Mental,0,1,track,2026-02-01
+78zkwFRyrCKKkeiNItka0E,D'stierro,5Xdi1JHMTxRYEBBsy4bdkW,La Danza de la Bestia,2024-02-24,1,309385,False,6g8oDotIYvhjhbeGcaiORi,La Danza de la Bestia,0,1,track,2026-02-01
+78zkwFRyrCKKkeiNItka0E,D'stierro,1NmoLai3yKYUpe2citFyrn,Ánimas Nocturnas,2024-05-17,1,230681,False,3fiBmqp8cAVnNz5HXJi9tU,Ánimas Nocturnas,0,1,track,2026-02-01
+78zkwFRyrCKKkeiNItka0E,D'stierro,7sHmMJsoPoirNCU0v8Ay4r,Justicia,2024-09-29,1,224998,False,3NRKmkYawYRTNICzMYCZhy,Justicia,0,1,track,2026-02-01
+5r1XtqeJmrchp1M2qTgcMe,ULTRATENSIÓN,6hUkKHmyy6y9g0DAe4Q0Gt,Chica Demonio (2024 Remastered Version),2024-07-08,1,196666,False,3qmUxdNweyxjhVeXj5chlU,Chica Demonio - 2024 Remastered Version,0,1,track,2026-02-01
+5r1XtqeJmrchp1M2qTgcMe,ULTRATENSIÓN,1qXNHovNk2PpeWAYPjaR5y,Búnker (2024 Remastered Version),2024-07-08,1,210609,False,32xDW9YjVspjY0eRrNJaEJ,Búnker - 2024 Remastered Version,0,1,track,2026-02-01
+5r1XtqeJmrchp1M2qTgcMe,ULTRATENSIÓN,4TOU10IG8DnHKobZkCBWik,Sombras,2024-07-23,1,279307,False,5DQ2IZV9N4mdnZy7FEX2Kp,Sombras,0,1,track,2026-02-01
+5r1XtqeJmrchp1M2qTgcMe,ULTRATENSIÓN,7r8lyQaxUpYrED7XMCYsTR,Destructivo,2024-08-19,1,224452,False,4zDXLjGaXtUzMuanFasHBg,Destructivo,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4XLKQbf1KIGT2RYvMKqtVs,De La revolución Y El Efecto,2019-11-01,5,283391,False,35H9OHLUo7LjBpkoEf4LfS,Promesas Rotas,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4XLKQbf1KIGT2RYvMKqtVs,De La revolución Y El Efecto,2019-11-01,5,286663,False,0bmXths2wGv9bucAovVWnb,Una Mala Historia,0,2,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4XLKQbf1KIGT2RYvMKqtVs,De La revolución Y El Efecto,2019-11-01,5,289755,False,20IetoOuPgwjUdN4Qwv5sF,Lección Aprendida,0,3,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4XLKQbf1KIGT2RYvMKqtVs,De La revolución Y El Efecto,2019-11-01,5,296825,False,3a7KhYi2zIEmslldoz4eLl,Escucha Mi Voz,0,4,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4XLKQbf1KIGT2RYvMKqtVs,De La revolución Y El Efecto,2019-11-01,5,249672,False,1O3FlQS7OVwgk3hqjL8VLL,Calma Química,0,5,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,1LWLnBAEehHHwxWPWGRWeE,Paramoral,2023-01-03,1,285250,False,3FytrPWJuHlw0i7naGhaps,Paramoral,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,69Fixxdz6pPjIOeDKUxJm4,Despertar Otra Vez,2023-01-05,1,324555,False,0eMhoitmkOQORmQmYSf4a1,Despertar Otra Vez,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,7lXlN7WUrgjeZqQSUEbzdM,Enemigo,2023-03-11,1,428500,True,2ORWydWfsegU9UyKGDOMpW,Enemigo,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,4Wi0XzO1MchQsvDCzhgUfW,El Camino,2023-03-16,1,326875,False,2eu5H4dLHCfkRvYLFqkqF3,El Camino,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,31MNmkpuOBAZXsw2VeesRZ,Fotocheck,2024-02-07,1,452661,False,1fJUsZuiB2VofkUEpOCLZP,Fotocheck,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,3ghYX6HgMQcHXFNrXNVy2U,Rodeado Por El Silencio,2024-03-10,1,304772,False,5vpDJHgkGTxPgkxgckZCm9,Rodeado Por El Silencio,0,1,track,2026-02-01
+21nTUDwniv8ZWZTT9NHKyF,PARQUE CATARSIS,19PdYiqriExWjbtjB9nhjE,El Imaginario De Volver,2024-06-17,1,363783,False,43ne48zMwe7wQaTo31wWK3,El Imaginario De Volver,0,1,track,2026-02-01
+0EDDgDcnN2xquqsjW9TlQU,Ia Suite,10Whi9qcHB6BeRZLZYAcJ3,¿Que Nos Pasa?,2023-08-04,3,198461,False,7oBa0VTQlGeZnPtsLrXpVL,Qué Nos Pasa,0,1,track,2026-02-01
+0EDDgDcnN2xquqsjW9TlQU,Ia Suite,10Whi9qcHB6BeRZLZYAcJ3,¿Que Nos Pasa?,2023-08-04,3,210865,False,7HqCGMtJB9yaVPlP8L8tBt,Tequila Shot,0,2,track,2026-02-01
+0EDDgDcnN2xquqsjW9TlQU,Ia Suite,10Whi9qcHB6BeRZLZYAcJ3,¿Que Nos Pasa?,2023-08-04,3,276716,False,7eTioTdvbEUWnRwFvad5FD,Me Hace Falta Tu Presencia,0,3,track,2026-02-01
+6DamszKwzoGhWaNgJH8wvR,Cesar Altez,49ktGlfLpsE2kNxgxTLKjz,Tres,2024-05-15,1,167885,False,0nIirhbaHVbP79Ts80WVVm,Tres,0,1,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,2bqnkxpmmjU2JNZjArU9Ee,HERCÓLUBUS,2019-09-17,2,341323,False,3KKUGPXs0aTBxvyxJC1IGt,Hercólubus,0,1,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,2bqnkxpmmjU2JNZjArU9Ee,HERCÓLUBUS,2019-09-17,2,241035,False,0wrjzOIXRKFINz2MQDPfBd,Comprender la Luz,0,2,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,75814,False,58e7Qo1gYhN3q6Sio9nk5B,La Llegada (Intro),0,1,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,290225,False,4fHHniYv9Jz2H7rRmtaN5p,Ruma Kamachec,0,2,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,341323,True,1vDYsGOQ4Y9m16TbeOyMkz,Hercólubus,0,3,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,317506,False,6FkLoGVKvuv8Hn9fP9AdiK,Lamentación,0,4,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,292498,False,6eVpTKawfZmrL5JY7LLhdv,Arconte,0,5,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,370282,False,0SY80E2UeWqmAAXJO7DWl5,Re-Ligare,0,6,track,2026-02-01
+1lIKn5LYpCq088wjFFCfYl,Hercolubus,0U4gnFljdMnN9WZunp1ThB,Re-Ligare,2024-03-29,7,241035,False,6GuUkGUWT39DvxCMiCbnz5,Comprender la luz,0,7,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,80000,False,3Sx45kufBjTOunSyIz7VWh,Portal Ignoto (intro),0,1,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,415239,True,1JYdNnMiqrjjfijtO9Sin6,Venenum Path,0,2,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,243838,False,4dMd4rexLwU2cAV0mHyb1V,Maledicence,0,3,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,276969,True,2Q9OHtoyqfUo2c3XsgZeCn,Descent Into The Primordial Pit,0,4,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,247111,False,1akrBczNutbTXMtzOuhvUg,Apología Iconoclasta (Interludium),0,5,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,362669,False,3cmeOy3YvdojdGYBtqbyTz,Witchcraft In The Porcon Woods,0,6,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,311569,False,3A7rdG3Pv9bRJAQeiICvF2,Stunned Spectrums From Beyond,0,7,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,321929,False,2PyrhgReFWPvlllcT81APn,Effluvium of Primal Entropy,0,8,track,2026-02-01
+6PIar2UREk0g1OyKHZli7k,Unhallowed Ground,5hbrRBmFBxslJRcp18doQm,Witchcraft In The Porcon Woods,2023-02-24,9,115000,False,6ZQUJp2YXoaWTm7Z42V4hV,Canto Primordial (epilogue),0,9,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,190193,False,7zDeroKN9gPPQ5VmUOLm0w,Humo blues,0,1,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,208201,False,3wE68Savdb01hnPw0xxXbP,La ardilla loca,1,2,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,199904,False,76H9vRuIGufAOoFowJZ3cR,Nena quieres Rock n´ Roll,1,3,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,244344,False,3qldeqGy6kd5aOR9YSBqmE,Perdiendo la Razon,3,4,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,175360,False,3XMNDvevDONtpadB8UoQ3A,El caminante,0,5,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,50ROiLsclSBM6ZaZDLMtE4,Simbiosis,2020-11-20,6,249704,False,3PwOsHNNwoo6COlFztDAer,Aun lado de ti,2,6,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,4gtPMByKVdwXe6GlRp8JFs,BABY COME WITH ME,2021-06-18,3,183844,False,0AtsMhQOzZLH1y7QQcyCwk,BABY COME WITH ME,0,1,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,4gtPMByKVdwXe6GlRp8JFs,BABY COME WITH ME,2021-06-18,3,191875,False,2oOiiggQNaSgPWFPUDRwsn,Ladrones,1,2,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,4gtPMByKVdwXe6GlRp8JFs,BABY COME WITH ME,2021-06-18,3,236216,False,3bgHRJJWThQdfzRyRIbjKk,Limbo,0,3,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,0qMkbr67hFKRkc2xRT2Tnl,Perpetuo,2023-12-19,3,224774,False,7d8y7Qe9sSl446ZhJQTrq0,Corazones rotos,1,1,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,0qMkbr67hFKRkc2xRT2Tnl,Perpetuo,2023-12-19,3,236520,False,07MnGzTKU7WjZt4KRot7TB,Gorrion,0,2,track,2026-02-01
+2jThHNUKXdCApQxpLGI59J,HUMO AZUL,0qMkbr67hFKRkc2xRT2Tnl,Perpetuo,2023-12-19,3,291081,False,6TuzvJnnmCDOKn86wvFIY4,Luna Llena,0,3,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,187015,False,311v7qcRKFNvNVnEo9F8b6,Entes,0,1,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,224197,False,1P2obY1v192NxMVOZktaP9,Verdad,0,2,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,183465,False,618kbyZ7kgc2XHICPJ94FX,Vida Pagana,0,3,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,263526,False,12DRq7IbbXE59VSGejqFyh,Vivo Por Mi,0,4,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,217594,False,2gNA8Gu5K8KFVJQQ7cgRdC,Caricias De Cristal,0,5,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,221349,False,3cDX8e3mR6A9tTtty4uI86,Lágrimas De Un ángel,0,6,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,277565,False,3FlB0ud6ettHnKOIPC4lWw,Aliviame,0,7,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,290669,False,5T7zIP0ky7DYE6zHbCXC3T,Nuestra canción,0,8,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,201701,False,1Y3TOzvAlsrWu3tzL7BR9m,Despierta,0,9,track,2026-02-01
+6QevX2rjH030ZkaT3F2wuh,KARIKATUMBA,6gp15jF97rqS9FKb7z6O2f,Hasta Los Huesos,2020-05-01,10,366478,False,0WizUuqyD59QUbcA7awocl,Ansiedad,0,10,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,80103,False,4do5y0YbUbfuH6ozZOrA5t,Intro,0,1,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,195734,False,3TPLAMTevXdqSScsoSu5lH,Al Sur,0,2,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,236427,False,3ZjWtaLnSROl3Z5e2E30Gk,Revolucion,0,3,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,217714,False,1cNzFP8mhYmpLA3pGKElqe,Salta,0,4,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,222433,False,0WWLhWxjzwN96Bs8DEb2ip,El Blues del Cañazo de Sol,0,5,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,173894,False,0GMcyFvNXkfAlHBUDsVrZ9,Pa Que Viajes,0,6,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,218987,False,4Ohr9mIgLIV1ul3At3NF95,Sospechosos,0,7,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,270281,False,6vdFl6soQ5Vz6QrLbFqyjT,Al Ritmo de Jah,0,8,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,244852,False,7LNK1nq7x3jPRVgC06ssZ4,Fascismo Terrorismo,0,9,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,331743,False,1iS2Pi17hWg9dh1gMcY2hh,Loca,0,10,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,2UBNcoWDdIXgCBVIASYZ1s,Pa Que Viajes,2015-10-09,11,181746,False,5LKdsuFJ5eBiFzNZqu72I5,Vamos Viendo,0,11,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,197870,False,13t3P7wJGKli1pYMCpRKCe,2 CITAS,0,1,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,208038,False,7vZFkN9YoHnf8kbdOjSAvV,PARA,0,2,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,125432,False,62zAc6wSV0RHJfMbFuNv6m,CON LOKURA,0,3,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,264764,False,3O4RzjJzzk0yz1pnFfsCxA,INFORTUNIO,0,4,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,121898,False,4HNbGGeDty1b5z4VM218l9,MAPACHE,0,5,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,222803,False,0mivXX6GTfd5rnICqiTsoS,X 1 SOL,0,6,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,223492,False,1JMGwT6XcC5fr4Khgpsu6f,LOS LOCOS SON OTROS,0,7,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,212943,False,0PSwkp7INNviYBjN9J8QaK,Y PLASH !!!,0,8,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,127382,False,6lYtvYr5XeNOYn3LguYtfe,ROCKABILLY,0,9,track,2026-02-01
+64Bl06UmCKShHQlIJu0ooe,La Kuchanguita,6bNhR3dRpEi22flMxF472e,Los Locos Son Otros,2023-08-25,10,279007,False,69HeWLTkr4rxSkJ0lV1VOf,EL RITMO DE JHA,0,10,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,178625,False,69u3ApsuRiVGMHMImhrSMF,Cinco Minutos,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,268875,False,3PSb6Fj6c17uJFUfBMHjDR,Esperanza,0,2,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,179812,False,44kbpHy6DXnEYvXchKsqPa,Rock n´ Roll,0,3,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,184000,False,6DhkRwKV10ThL6JGtFRhyS,Te Acordás,0,4,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,257374,False,5FBscalXTqbLmGPI7jk4mE,Cuarto Día,0,5,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,163874,True,0WJcVORQkIaYC7KxlJ4D3G,HDP,0,6,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,190000,False,45dCaipDingT6FvM85lufk,VEM,0,7,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,168124,False,6K4qIF55F5xIUYQKoDEbOD,Yo no sé,0,8,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,112250,False,4Nc1YK1ZUPoweWOriS9CSw,Cerca,0,9,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,145250,False,0wbBBBevo3MkE8REFlA2XZ,Alcohol,0,10,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,135875,False,1sapY9d6a9rXrlm9vCMu6G,El Cayó,0,11,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1MMC9polKnIJpj7C6pJlfm,Nacido Libre,2003-06-14,12,168625,False,2XJF3aJ3jGDltDbZ01A9nl,Que Sería,0,12,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,6ZItbEp6rRxRcy8bhOnBFz,Nunca es Tarde,2014-12-01,4,138440,False,3ltabLavVatbYcTdEZZzgR,Fuerza para seguir,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,6ZItbEp6rRxRcy8bhOnBFz,Nunca es Tarde,2014-12-01,4,125840,False,79ogwmGhYs8YR8qmLwmI4P,Verdad,0,2,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,6ZItbEp6rRxRcy8bhOnBFz,Nunca es Tarde,2014-12-01,4,83800,False,55j0UJg4QGM1z7B6Ox7xWx,Temor,0,3,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,6ZItbEp6rRxRcy8bhOnBFz,Nunca es Tarde,2014-12-01,4,199877,False,0XlMKGSBt6PvVwyGOX0RGS,Betray - Version,0,4,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,227026,False,5b5YLpswUAjTXJPNiRI5Nw,En Tus Manos,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,74600,False,6As3ItZeU3pvHWh2LWbQh2,Bvpv,0,2,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,146373,False,2nactzmANJkl0JUN7C0aoh,25,0,3,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,275893,False,1wstE1Hus06shvcXZXTWUk,El Tiempo,0,4,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,143760,False,1wnc8Qss9gXdLZR202LV63,Es Una Mierda,0,5,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,181693,False,61Wadl5oV1nNyNpxDs93lW,Poder,0,6,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,138440,False,43KjwdpNOrpJ8DIq6NlJEJ,Fuerza Para Seguir,0,7,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,83800,False,0VLOOWSMxzGBxz85TnkaZH,Temor,0,8,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,125840,False,38jRATOCiZnRoeqMEARZZg,Verdad,0,9,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,145986,False,30QMo3Fr4cdh8hIG7pe5jF,Uno Más,0,10,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,187240,False,2BKftEF7L90X2BtBJPK103,MKB,0,11,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,191000,False,4S0ROqs0c5HrW6ScaKBIKZ,Ya Volverán,0,12,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,2QoX1PRbSSDNcRRYDy1mSW,Fuerza Para Seguir,2020-05-06,13,190500,False,2PSd2Q3DPMe2Px7Uamq3kB,Corazón,0,13,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1KHwd4R3eBoGVzyJEXV9i5,Ya Volverán,2022-04-11,4,149040,False,4Ah2iMX97nSOqkXTeKzoZC,25,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1KHwd4R3eBoGVzyJEXV9i5,Ya Volverán,2022-04-11,4,126120,False,0MxP71aSYFrQjzopt6hk3U,Temor,0,2,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1KHwd4R3eBoGVzyJEXV9i5,Ya Volverán,2022-04-11,4,219840,False,15NaEQhFb8X60HOZXjEsXE,Ya Volverán,0,3,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,1KHwd4R3eBoGVzyJEXV9i5,Ya Volverán,2022-04-11,4,282000,False,2vSoYyX0KvlfoXPvVGnoho,Corazón,0,4,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,6OWIz31AGE4X161T56YZaZ,Regresar,2023-07-24,1,176124,False,5CLCc4nEyXW46sPPw2E30n,Regresar,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,522v3GqXCoqgE82EKQwcRn,equis,2023-08-28,1,165750,False,5F7JjVvaDYgKR9654bMoEQ,equis,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,142000,False,06AGeHMjFvpAIVWy2jYIfE,Calma,0,1,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,87750,False,2XfkdXEQpIh6BfIH49GaC0,Ahora,0,2,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,165750,False,2OBRX0PLLaCVMwd1fiw9AP,Equis,0,3,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,141124,False,0MDipySnmhY5yukVAVhyt2,Refugio,0,4,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,176124,False,40F2i6NN892zhdBWFhI0dC,Regresar,1,5,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,172500,False,7Cva1oGanOd50bkV68D5I2,Momentos,0,6,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,141937,False,2lYnGhSpZ4WqtQi2wMROHI,Atrapado,0,7,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,84000,False,6l6lx1QwnDPjW8atJhYd0a,Temor - Sesión en vivo - 25 Aniversario,0,8,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,86875,False,1RqNmFmWN64ChPD1utNA8d,Ahora - Sesión en vivo - 25 Aniversario,0,9,track,2026-02-01
+0uRIPID6a0FdRfx78fMkrZ,Unidad 4,5EcEADB1lKVOnFY8d3ogBQ,Atemporal,2023-10-12,10,194875,False,0xSEYtLQ2juSEecXNrUOJA,Corazón - Sesión en vivo - 25 Aniversario,0,10,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,80573,False,0uKVKQmFY9VuwOQz64TJT5,Soledad,0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,167320,False,79MCea6BMRy3NDXzVDVulh,Sinceridad,0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,159120,False,2kHW0t8k1gvw7WtnsgOtUL,Destino,0,3,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,161786,False,6dEuEXenJI5zJm2RLAysbP,Camino a Casa,0,4,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,235000,False,1cffNGWhQ1j6KNzv6JCo6C,No Me Rindo,0,5,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,252373,False,15Nk8eXWdNjA0PBRiD1blY,Mas allá Del Sol,0,6,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3qygUNUIrUOLVEnkHYTRWC,Camino a Casa,2009-10-07,7,298840,False,40kcLmUIZVN94huwJisQMU,Algunas Veces,0,7,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,23YnrJFRkFCekEoul1Yw9x,"Caxamarca Hardcore, Vol. I",2011-09-01,2,113266,False,50baP2Wgij40iWKlNr8aaQ,Desesperación,0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,23YnrJFRkFCekEoul1Yw9x,"Caxamarca Hardcore, Vol. I",2011-09-01,2,177000,False,5e9IlNoX4Oc8DZchRA1WOA,Un Solo Sentimiento,0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,90440,False,1231BJktPdMa5vX0wrPrjv,Preludio,0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,180666,False,1eLWGrmttb05NmtN8gMVS0,Sobreviviendo,0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,117146,False,5J0NbobdKr42uzJDrfpkD5,Despertar,0,3,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,190866,False,01AfdDLuDG9t3ZPJqkwpgQ,Historias,0,4,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,162546,False,7iragQPlDADklvUdoq64AT,Recuerdos,0,5,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,139040,False,2Wr6E427TljXN7h3cFV9Vy,Circulos,0,6,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,189040,False,2xWMUrUo9RmDghimykwxKC,Viento Del Norte,0,7,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,197160,False,1XJEXosAIsybyjuWWVLt46,Memorias,0,8,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,115226,False,0uKJDO392w252vHp1w0LEr,Desesperación,0,9,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,6KNiFnvgjxNa8IFZRfiFnz,Historias,2011-12-27,10,174000,False,2SY2VqmBXStPhORm6LbfLd,Un Solo Sentimiento,0,10,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,2ziqBtvxyleDxsruFx7diG,Atake Independiente,2015-12-25,2,194528,False,1AOb9pLIf6YOfAAuDpC2ht,Entre Lluvias Truenos Y Rosas (Cover Ruido Negro),0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,2ziqBtvxyleDxsruFx7diG,Atake Independiente,2015-12-25,2,197747,False,1b5RNIX40HkUYtLRi8Dawi,Esperanza (Cover Unidad 4),0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,7kYzQLc676LwZOI0RhxPDd,Kaxamarca Contra​ (Ataka),2018-04-30,2,161786,False,3fUMF4sdr4E2hMcdEtSBva,Camino a Casa,0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,7kYzQLc676LwZOI0RhxPDd,Kaxamarca Contra​ (Ataka),2018-04-30,2,197160,False,1tHBx3XhYpnfvcoDEQo2hb,Memorias,0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,206615,False,2yyAYCGFjsrL9OKAOpo3RJ,Palabras,0,1,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,102976,False,3rAIVesMcP6aNb4ThdevjL,Gritando,0,2,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,149538,False,2oZcNC5TgHMvC3ZZGhxCgF,Silencio,0,3,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,130461,False,35jCS0tWglG8docEldaEa7,Un día a La Vez,0,4,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,167368,False,1Z4oxzkS2GTWBTqkheKQTX,A Mi Manera,0,5,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,129157,False,6QF34Z3YlFgOnYbCPzJoJt,Crónicas,0,6,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,154153,False,5PGIPzPKahPzXiwcdR5VwI,Prejuicios,0,7,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,162769,False,0u4q7mSaH2F3vU3IriEJhX,Invisible,0,8,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,221100,False,2rridz6w4ARxKUo2VLkXWH,Ciudad,0,9,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,108615,True,5hFb6XUiP7CxStO7YRzcrE,Nuestra Distancia,0,10,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,181360,False,7lbhfztC5wQFWfG2qI89JG,Olvido,0,11,track,2026-02-01
+1Mw1FL7J92Fv78Mgi2hZ3r,Nueva Dirección,3CFOGbwa3y2ugKpwou35MT,Silencios,2019-04-07,12,193714,False,2phb2PhGQ7T16r2T3T0xzV,Escapar,0,12,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,88477,False,7hTVweXwFy2yib0XDVGcHD,Los Pasadizos Entre Los Submundos,0,1,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,154250,False,611B5CJR1Xrklu9iZWhPpK,A Diez Mil Años Luz De Un Corazón,0,2,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,140502,False,2WXJSq5hgGpmNoNI7BOJvl,Odio Los Circos,0,3,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,123750,False,6aXAI7scR947L5wnCZVAr2,Animales Mecánicos,0,4,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,158564,False,2Qu8YhHsOOwLrz6PegkP5Q,Cuando La Oscuridad Destroza Las Memorias,0,5,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,136251,False,3SCPfFMYMBWFXLrR3jFFUr,Secuencias,0,6,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,122840,False,2OZ0KldN8Eblv9tzKlC0Tf,Entre Mi Piel,0,7,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,129858,False,1wyBVFUz6hDw9FvHMLKFU0,Stereo Destrucción,0,8,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,0JzLroQB9DuP4Gp2eaV6lf,El Inicio De Un Nuevo Día,2016-05-11,9,181518,False,4Q5XEMkKEZiEsCicUMNHir,Ciudad Deseo,0,9,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,4GYXzjOgZcgD5RYms7TjxW,Padme,2018-10-08,5,176750,False,2x7avyHYIY6PpX9qTRAHGR,Pesadillas De Un Soñador,0,1,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,4GYXzjOgZcgD5RYms7TjxW,Padme,2018-10-08,5,184500,False,4FgpXgWqgwH3PgAh4MRerz,La Mujer Que Nunca Debe Morir,0,2,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,4GYXzjOgZcgD5RYms7TjxW,Padme,2018-10-08,5,188421,False,0jgBR71ZWHcP64kl2Zbjmx,Abandonado,0,3,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,4GYXzjOgZcgD5RYms7TjxW,Padme,2018-10-08,5,171093,False,7szqww5QngZ8X3qKbqj5Nd,Abandonado (Acústico),0,4,track,2026-02-01
+1pcj1HjdASRUdmj724Zoz0,Padme,4GYXzjOgZcgD5RYms7TjxW,Padme,2018-10-08,5,142229,False,4n90NdMYSkySXwyFQqfOl9,Prepotencia No (Sna),0,5,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,204000,False,1mU2H4zyu5MlkyvMlmj6qt,Oráculo,0,1,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,178000,False,4OP0BydDEr4Y8OOtZ9q3jT,Voces,0,2,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,223000,False,3Att9LlbHuerEQzxvmc1qM,Resistencia,0,3,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,150000,False,0qAVfydMN9lLSOWYypBQJ9,Terrorismo Ambiental,0,4,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,217000,False,3jb848LuqOiVPrnHzqPfaP,Ahora Es Cuando,0,5,track,2026-02-01
+6oZvuD38igJklIEzl6nOpm,Regret,1JctK5dEzwwHW8s4L34sxG,Oráculo,2012-09-07,6,229986,False,7xi5keD4swrAsfPHsbxBZH,Venganza,0,6,track,2026-02-01
+3dE4EN5gLrnUrPctVqQhAn,DEKLIVE,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,163468,True,3Nj1VKkONtZYTLSTYUQkOu,Buscando una salida,0,1,track,2026-02-01
+3dE4EN5gLrnUrPctVqQhAn,DEKLIVE,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,169348,True,2uO5UCVzAISMlm2w3n4iP5,No me importa,0,2,track,2026-02-01
+3dE4EN5gLrnUrPctVqQhAn,DEKLIVE,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,138669,True,2nv8Po2Flnh7KBJnwoGECC,Generación,0,3,track,2026-02-01
+3dE4EN5gLrnUrPctVqQhAn,DEKLIVE,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,174149,False,3PQf9nRtqNiBOjjPeIHV96,Vivir sin ti,0,4,track,2026-02-01
+3dE4EN5gLrnUrPctVqQhAn,DEKLIVE,3ZtFkAocZvRxSML180Lzkx,Buscando una salida,2023-08-05,5,218267,True,3nGpn4hrvKbBBb5LIJTxMF,No hay justicia,0,5,track,2026-02-01
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,1LUFIDKQrAYLQnvsCppQj7,Niña Del Ayer,2021-11-28,1,274197,False,6Msvy7yoPMAhMGHO0TX5Pq,Niña Del Ayer,0,1,track,2026-02-01
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,09GXE3pVebCIudkr54HEzP,Nena,2021-12-31,1,217578,True,7atoHVCWnyLzkComMPEMaN,Nena,0,1,track,2026-02-01
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,2SlG22qSi6vl50rr2r8jNf,Tú,2022-05-13,1,248000,False,75R4gW4nzBDaG6uFBkPWxo,Tú,0,1,track,2026-02-01
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,4ocZORUDTXHuPyCFW1abvc,Viviendo De Ilusiones,2023-03-13,1,263707,False,7kAKoaAshM6jbcvD6GiZtK,Viviendo De Ilusiones,0,1,track,2026-02-01
+2sOpukNHDt6c1DRS9mru5P,Aerófonos,5E7odlZX39gJ1BUAFnb5hy,Qué Hacer,2023-03-13,1,222972,False,14Sbqv0mTM1MYVVs5lmXYb,Qué Hacer,0,1,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,276500,False,06flhZlKHEj10zPrjMmPRc,Yaraví (Olvidar),0,1,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,261875,False,4mdUwzk50sSxliDypTsYzW,Los Molinos de Viento,0,2,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,138875,False,5ds6DIRfetMdv89REZkotv,Fluoxetina 8 A.M.,0,3,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,215875,False,7zAvZ565LpTIu3bSEEZEhn,Mañana,0,4,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,197750,False,7qlf74PEvKd4uDqtS4jnTm,Gratitud,0,5,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,205125,False,6I1O8T9SnqMywCARDg3vAc,"El Empuje, El Ángulo y la Velocidad",0,6,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,230625,False,6JWjSt2ld9wpJXEOS2ycZo,"¡Sonrisas Chick, Ojitos Pam!",0,7,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,3NPQ2SOetk8KViWdB8q2qL,Antidepresivo,2020-03-04,8,79414,False,7BB14R6p08jnKmYxWMqskg,Ofrenda al Cumbe Mayo,0,8,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,178607,False,7Dhhs9TpKqk5RBI9kjRuBS,Expiación,0,1,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,202142,False,3Deb7OeP7g16Vq1FGrb0sU,Noviembre del 20,0,2,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,188588,False,34s96LmAu0MaXbKLKqawqb,Epifanía,0,3,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,288334,False,3mPlmXqvH8Kf9mfHueCxIS,Aceptación,0,4,track,2026-02-01
+3ZPI2Fc7Zl9CuTf1ETBtJQ,Ezl,1e8X7qej2vgAzrFKQLjNpH,Los Lados B de Antidepresivo,2023-02-23,5,210454,False,0ZegezVgrb7echQpNqXDwp,Volver,0,5,track,2026-02-01
+29My4UUnBxYkH9QfOklMd8,Inner Sins,6iTuBIacxzFfk2lWJzFhsS,Alter Ego,2021-09-19,2,254000,False,7nvi9S9ejiwaY87h3zcR2d,Alter Ego,1,1,track,2026-02-01
+29My4UUnBxYkH9QfOklMd8,Inner Sins,6iTuBIacxzFfk2lWJzFhsS,Alter Ego,2021-09-19,2,221000,True,63TYazdxeIL78rOi0AjBGY,Problem,1,2,track,2026-02-01
+29My4UUnBxYkH9QfOklMd8,Inner Sins,08UtJlyy11QRSO22DUYYt6,Espiral,2022-06-26,3,236000,False,2XhMAup5h1hX9Apzd1vUNq,Beatniks,1,1,track,2026-02-01
+29My4UUnBxYkH9QfOklMd8,Inner Sins,08UtJlyy11QRSO22DUYYt6,Espiral,2022-06-26,3,218500,False,6XPv2lI62yI1RWHeaNVnSb,Oddtrip,1,2,track,2026-02-01
+29My4UUnBxYkH9QfOklMd8,Inner Sins,08UtJlyy11QRSO22DUYYt6,Espiral,2022-06-26,3,214000,False,1XaaqQ3x7NYZELT1qbbZZI,Espiral,1,3,track,2026-02-01
+4mnmiDdlrvwc5ukEdUGm2p,Vanderlast,4rwjeuhhVmteg9CH84FPAo,Irreal,2020-09-17,1,322500,False,275bqaXzXNP5zVUMqtRrBp,Irreal,0,1,track,2026-02-01
+4mnmiDdlrvwc5ukEdUGm2p,Vanderlast,6KWBxD6LcfSPoGJrwm8BK2,Floops,2022-08-25,1,264798,False,0gzukNHVyc8m7GBDNOEh6v,Floops,0,1,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,7jjbYQC2WOIbeJ24IxGjEs,Chuchuwasi (Versión 2019),2019-05-03,1,102836,True,0uS7G1mSbcWeC7glXES1X5,Chuchuwasi - Versión 2019,2,1,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,120736,False,1ZVSD83hHuxnlue12K2yEV,Apatía,4,1,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,95219,False,7t2YEtpFp0z6VgIPcre5sD,Ministerio,7,2,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,116955,False,622tdaS7wh3jE7CRqwr72m,Los Ladrones,3,3,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,121666,True,1oo4kCavn7vh4lwbWDvfP3,Las Niñas,11,4,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,119550,True,3M36wy5CnD3vxGAoyXBBa6,La Pieza,3,5,track,2026-02-01
+5ZMyv8JyfzDL3m9DJbhO7F,Las Ratapunks,5HhHeMq2eUUiCHobcqjIqZ,"Fracaso, año De La Rata 2020",2022-01-08,6,91130,True,2W1JM67TQL6HHUUNwEwt7e,El Calzón,6,6,track,2026-02-01
+4aDEsatTjLetYKuP72qMix,Los Avezados del Mashcón,7fmTezwDccjZLUpobN0Y4o,Me Roban/La Minyula,2018-05-01,2,138533,False,05NMl1r4EhoUxkYXqpf90t,Me Roban,0,1,track,2026-02-01
+4aDEsatTjLetYKuP72qMix,Los Avezados del Mashcón,7fmTezwDccjZLUpobN0Y4o,Me Roban/La Minyula,2018-05-01,2,111932,False,0DPfkAWDuXTu0veB7hriCE,La Minyula,0,2,track,2026-02-01
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,25130,False,6g9W6ib6MaEnhQl9SmYPbt,Obertura 04,0,1,track,2026-02-01
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,194329,False,6WRJGQTBhBh157ApaVCQhN,Apate,0,2,track,2026-02-01
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,244820,False,0IJrCaqJSdSuamyVQxwn2K,Destellos,0,3,track,2026-02-01
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,247509,False,2WkL7354uC68qiRWuUKyuj,A Través,0,4,track,2026-02-01
+28rbPtAQTH0QQp6anhrwzK,El Cuarto Alterno,3dqmhUhDCt18sf3EuoxpoJ,El Cuarto Alterno,2020-12-29,5,226000,False,2H3PLelp31iCW4AefDV81w,El Año de los Gemelos,0,5,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,203281,False,6vLOrMKhwEG5WUasKMWYDW,Bajos Instintos,0,1,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,212385,False,2jqTwO1P59pqH10Myoc2lH,Bandicoot,0,2,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,269905,False,66i7d6j7hQwUM5sp7zy2p5,Eclipsado,0,3,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,229547,False,0ZQcJJQcU50C5grCPqTkqh,La Llave De Neptuno,0,4,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,281500,False,5O2v2EnJRTK2UZmkca5WGV,Mijail,0,5,track,2026-02-01
+0LdkecUscqCgsjRlsOIVBX,Los Bandicoots,4bEXaVLw2nWVSliVs2Ti4g,Placebo EP,2019-11-22,6,261053,False,4nIubYb9o9GyIHpYmBSfOj,Octubre 32,0,6,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,252042,False,7k9gl44WiWugdZhd1MP02Z,Nosotros,0,1,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,349907,False,1vT4zvMalKxaSudh8F1tZf,El Dengue,0,2,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,330684,True,1feSKPyqJnAo3QeEIP7t6Z,Mátenlo,0,3,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,274316,False,0QR5zlXwKjw5LthEeI3EcP,¿quién No Lo Hizo?,0,4,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,184778,False,0fi06cFC8PakfmKIluN4lp,Hoy,0,5,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,234283,False,5Pk60TTo4Y3cFGOvxRuRWp,Raíz Cajamarca,0,6,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,211440,True,38JQTRQJrMNywl7qb3Klfl,Cumbia Asesina,0,7,track,2026-02-01
+6FwscGfL7yFa16qvtP57Cn,La Parka,4yjRi6EnZRosOU9pTR8hDs,Grandes Éxitos,2021-11-19,8,255085,False,0D8XEYyDQaUCgfvz9BeQmP,Mentacalipto,0,8,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,216343,False,3HWtL8jpWcbEvsKqcHLU6j,Pre Lluvia - Intro,0,1,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,245402,False,5waFTMITmMZl9HG78w2iRp,Tormentas,0,2,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,280202,False,6uzaz0SWDhMXvcc4D9xRNT,Aves Nocturnas,0,3,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,180542,False,3D8zlsAfRxE0xqDRSvrgNZ,Toro Nagashi,0,4,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,298491,False,6tQE1is6Yz1x5hSyGLTeYm,Corazones Niños,0,5,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,211290,False,2kO9cx3ZyYgAI7D7f3lLRg,Sangre en el Río,0,6,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,240426,False,6rLn3aihdfYmljDsTwt0tb,Auroras,0,7,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,156933,False,4xVsyTHNo70BdtiKBJTq3f,Este Mundo Adulto Es Nada,0,8,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,213111,False,2EmBMK24vviOsJf1Pq3mo8,Solo una Vez,0,9,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,313639,False,0jTaamhmazb5ggvIyIlTQB,Por Todo,0,10,track,2026-02-01
+1pm2rVqiA6rikrQvYjSW0R,Corazones Niños,5muQTL0GU6wWZUe5yklNIC,Tormentas,2022-01-15,11,207021,False,16lpepUUwW8nxKG5mr9lP7,Mañana No Será Otro Día,0,11,track,2026-02-01
+2ajHn59RiqeMcI9hxtwbwF,Capitán Mad,3iWG5cMcxxRTp2YFyqyP67,En Nombre de la Guerra,2020-05-10,1,260210,False,0MV16NS3n9XUXsKW0sgb8y,En Nombre de la Guerra,1,1,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,90266,False,3RSTTwPb9aipEpdBTAL6Mh,Intro,0,1,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,219280,False,6bsviTjElzOvB1YPDmflWK,No me digas,0,2,track,2026-02-01
+7JRy4IIFbjVGZVh0zzX5hV,Arturo Chavez,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,207920,False,084soE2bQzoj85L0wEvxA8,Tiempo al tiempo,0,3,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,292000,False,3d2wl7ipGORwNz7ALoCTjT,Incompleto,0,4,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,237800,False,14OcEb5twHZBRbi6RGHQhQ,Junto a ti,0,5,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,227000,False,2sQ28vwGfCnjsWXoVwcF4r,Cada vez que te vas,0,6,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,186146,False,52TDx3oE0WI5R4BTSPhenl,Perdóname,0,7,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,182253,False,40ogw4pqmuw9xhKDqaWlcZ,Indecisión,0,8,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,169613,False,4bcvy4EDnue4mvMbfDzXJL,Aquella ocasión,0,9,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,216680,False,6kmh7bEkWEpCp1FdoXHu39,4 días,0,10,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,211000,False,3YYzqgp8T3BIB8n80Aviky,Dile,0,11,track,2026-02-01
+5FaFqx2NMa1TuZohIQu5Bc,Luis Cordova,4oDZKKDBtFIDDni2IJMqhc,Hoy... Si no sigo tu luz,2016-10-16,12,220000,False,70P7kd4SpZqAN4ArEGEtsM,Disimular,0,12,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,251382,False,1jQqBffFaunyA6eQELZ67P,Que vuelva a ser igual,0,1,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,215657,False,6BdLBv6zYLCpu4UOf3VQ4v,Se nos olvidó,0,2,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,265097,False,2DJc8IB2dfaowDDqpAZw84,Entre tanta gente,0,3,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,224444,False,40gqCLQ0sRHZvlF04VvUi7,Disimular (Versión eléctrica),0,4,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,251225,False,0jJYYyX6Gy0i1UMHDTSU54,Color,0,5,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,270666,False,7z5ALxhlLAfuT6hBUsxrFw,Tus Pasos,0,6,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,236363,False,7meeF1EvFIvfE1jPcXysbX,Cuando todo cambia,0,7,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,284888,False,1XhBr1m7OWUjLQIZH9xlKk,Tiempo,0,8,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,195357,False,3W2YjOHucYlmRPUt02NhI3,Siento Que,0,9,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,200275,False,1MYNlXdBjXsBIcB9kS2qos,Dividido,0,10,track,2026-02-01
+3mNFzSTrAxBFyHmSKu4UJS,Tropel,2g1yXG4SY1ZmjM16F78f9l,TIempo,2016-11-11,11,153138,False,4kkq7pC4C3s8rMkfJMBAwE,Si tu no estas,0,11,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,214960,False,3uu2xQ4w5PlyfdcpfQek4s,Cuando Fue la Ultima Vez,0,1,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,288600,False,26pjcvF9FwpZthbqROgDtY,Olvidarte,0,2,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,212146,False,02gSaARjzkP8NeA3CAWmrf,Me Voy de Casa,0,3,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,200560,False,5ph7CPVgEs0NoH19TAHIhl,Urgente,0,4,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,257251,False,6hxT4OTVxcjZmOW5IKDq41,Extraño Tu Voz,0,5,track,2026-02-01
+5aSTa7hXCa6B8TxZcTXema,Dpurap,47uNV1S1wwsPgpZiHYD2z5,Dpurap EP,2004-08-03,6,86776,False,6xTZctdfOy3e8gz7gzJ9gb,Ella Que No Dice Nada - En Vivo,0,6,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,250346,False,3zx6Nm81g7rSPDlU1Cqo2q,Mil Caminos,0,1,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,205573,False,6CP5WpX9Il8S7h4FueVBs1,Rock and Roll,0,2,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,213306,False,6bqvAHBq1XQBBmILO7GJMK,Psicosis,0,3,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,343040,False,3C22Ll08YCahzovTqdiDkW,La canción Sin Nombre,0,4,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,280200,False,716ZsSJz4Mqobu94HaMIsi,Dejavu,0,5,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,176426,False,0D3aFUd84zvZHsW0Cysq7r,Fóbetor,0,6,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,312773,False,2zvPmK6TXRBg2nthoybkJa,Juegos Peligrosos,0,7,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,276013,False,7iYFmnWFe16A7elfppSzye,Silencio Eterno,0,8,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,318946,False,1isI3whGVNcbXon2Qhb1VE,El Encuentro Final,0,9,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7L48xahVnWfvzfPSh615Od,Juegos Peligrosos,2019-03-15,10,233893,False,4Igry8MTQ8kWkgnrwraE8H,Redondo Tacho De Basura,0,10,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,2WS4UZ6cQtRjuNK3nrSEOi,La canción Sin Nombre,2019-11-20,1,343047,False,1XSYnuMLYbac6htUFAkWYA,La canción Sin Nombre,0,1,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,7cTUCXDSDrgcBqXpFW0FIC,Atrapados En La Red,2024-09-30,1,259224,False,4UfnunaAPmGuCQAq2DpsOs,Atrapados En La Red,0,1,track,2026-02-01
+6YHg4HUoFJbY954zLi2iUv,FÓBETOR,6La5VbLyGvs1frRojuwh0L,Mal Humorado,2024-10-17,1,271385,True,6EziI1eUiUvFGYeHM2BDux,Mal Humorado,0,1,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,294755,False,3gwpH9XTvV261H81qsrOTf,Domingo por la Mañana,0,1,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,188410,False,2XZLS98xWswRV7DdD1ZEzp,Supay Wawa Crom Alias Hierver,0,2,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,188204,False,4hKLBRPLSugWBTC7OVOGfT,Batecaña,0,3,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,99434,False,0KDduLjdUezubxN8MfvUyK,Otra Vez,0,4,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,220486,False,0RpUYtl2e5tQj5LqAAi6uK,Chueco de la Cholla,0,5,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,251134,False,1jZv4E9GOdcpg5jPokLq12,Doña Martha,0,6,track,2026-02-01
+48vuSIheJozFJH4rR7hig4,Batecaña,2AUvDxoRmuJaNYFT4GAWoM,Gracias a Dios Que Llegaste,2019-09-06,7,249503,False,05DXoL9UcTCTA2xWT6oPgN,Araña Ska,0,7,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,180960,False,1DHAbfkhNc16wU4ZcFtl96,Ewil Whirling,0,1,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,168533,False,3dW4ne5QmNymT9MTLczUjz,Shivering Sand,1,2,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,158066,False,7qGwSrpc1z94wRKzrPd0Ua,All the Same,0,3,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,183106,False,4jOTYQXHL67tROKHO8UEye,Ghost of Someone Elses Nightmare,0,4,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,177026,False,4D5ZRx35HnqyjTnavU5RNB,Into the Other Room,0,5,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,149293,False,1zOWJN67kD1v5N30gaGGFq,To Whom Do I Pray,0,6,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,157133,False,1EFyVgshQD9IlD46CARUIR,My Little Pussycat,0,7,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,152040,False,6r2oEyRIivkkFp3sKpgzf9,Let Us,0,8,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,166200,False,2kLFzCJRmTCaRMZEgxFX0t,Shadows and Moonshine,0,9,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,173333,False,4cFP1KQV0q05L08YUa5kcz,Crawling for You,0,10,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,106133,False,5p06W0QpMeF0jMKFF2m49O,Down in Your Silvery Pool,0,11,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,2JblX4J7CkB5sKJ6R3wzUT,Stabwounds,2017-04-22,12,174746,False,6wZDBT15YEvIK7Ecjy4LrH,My Favorite Disease,0,12,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,1iO9i57UJDhFtJBJwjYxvv,ALLEIN - 홀로,2019-11-19,1,251590,False,7bJraaHzXWQPhohSvSVJUM,ALLEIN - 홀로,0,1,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,4f4QqwbXeimtAad5ab8w1b,YOU,2020-11-13,1,211200,False,2IEsEFoa7ZgOcA6aAvcPA8,너니까 (feat. 무니데이 & 차지영),0,1,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,34b89xLy8xDDRbp5OqYGX3,Just Look,2022-03-01,1,253977,False,7JmIRuJztFuGz6C62GiMAS,Just Look (feat. IAO),0,1,track,2026-02-01
+4A3lFNuHaD2PvujaNQIk62,Allein,6GSqAYZ1PXWek8JAcLByxK,BURNOUT,2022-09-06,1,251214,False,6BKFD92LIXORXceJErNN7s,BURNOUT,0,1,track,2026-02-01
+389mR7D4QuARspzfXmAk0n,Raulo Tejada,45NWQIscYYBDJ8m0h4ba5Y,Un Segundo,2018-02-01,1,252399,False,5n2tqFnOhMcwt4sOj58HVj,Un Segundo,0,1,track,2026-02-01
+1Bz0I8J17Jz5Et7K3blvY2,El gato de Salem,6OQWsyzgrEJtVVMKpPjf09,La Bomba 16,2020-10-23,1,248056,False,0ppc5pQYkFXtt6koCZwPUN,La Bomba 16,0,1,track,2026-02-01
+1Bz0I8J17Jz5Et7K3blvY2,El gato de Salem,5tjLQQFQpAGFXVZgLrFx0u,Kimera,2022-07-19,1,121279,False,0GOgGoj8s5Ffk7H50vekLr,Kimera,0,1,track,2026-02-01
+1Bz0I8J17Jz5Et7K3blvY2,El gato de Salem,4k60C68oAqxyJVgaCJZyvl,Dados y Barajas,2022-09-17,1,223000,False,7CzbTPbPyTMjuU4h9FAN3O,Dados y Barajas,0,1,track,2026-02-01
+2HqP1wN7wnxuts1f5yFodp,SN Gee,31NHNEMgD6S6TEDVjfMzF4,Solidaires,2018-06-08,1,179476,True,2anxFT9G9cWYOhbthq0BrE,Solidaires,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,2yZ8ttpnYfXzfr3Aera0EE,Vida,2019-10-20,1,147487,False,4sMFXrZofGu1hhSBjWkCc5,Vida,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,60p3YxaRW2RE4Qt2p4oGo4,Главный кайф,2020-01-22,1,209515,False,4b3toezESAep7rzMNK1p6K,Главный кайф,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,3pQToEDACZ7ne5LoCrYcL1,Lume,2020-01-24,1,216372,True,2ud0lHtN9EJJyxjVvKoSVm,Lume,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,2uC8NJKfkAYNWIm1WGVq2X,Versos,2020-02-14,1,192072,False,3zcGvur1Q91X4VKCIxAIZn,Versos,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,5pd5UdmHYrkFNoEHjKFMsL,Главный кайф (JONVS Remix),2020-02-22,1,247741,True,2YLfnp4mYr7ZwfYR8BP0lX,Главный кайф - JONVS Remix,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,1U5rFE5fuBABvPjvtueeIT,Vibe,2020-03-28,1,258220,False,4LzjWN9QzIiKcp6PGhk56e,Vibe,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,0vspp3yMN3EBCYFmU2ZZBC,Viajante,2020-04-13,1,222197,False,2WYNUIuroaqGGF32bg5sm5,Viajante,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,4UatPrFIoHKJBlYcmRZyRG,Retratos,2020-04-20,1,184575,True,71OKK3UYobj449RvrBFdVW,Retratos,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,7HDgaVbOqamMAjLji9x4N6,Научусь любить,2020-05-31,1,234600,False,0wDg2mdt8Vs01Q8I9insaI,Научусь любить,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,3m5737T87paNBY7qf3C39A,Bando,2020-09-18,1,191892,True,1yzknJYzx3Cwxhf98iAH7D,Bando,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,6yCkwcp0efOuHS8DDIuOxi,FEEL IT,2024-07-21,1,185999,False,5vtHj8GgvZNlIuYN7W89T4,FEEL IT,0,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,6kqZFeStTXFTN9hLTVRif5,Kaesanide ILLUMI,2025-12-26,2,199509,False,3AWtO7DSds2WU76JT1RfpG,Kaesanaide (feat. Yuta Hashimoto),1,1,track,2026-02-01
+6EzGO3Jj8mCVJA0naZ6Pmq,Yugo,6kqZFeStTXFTN9hLTVRif5,Kaesanide ILLUMI,2025-12-26,2,201893,False,73hBnmU31RYOPLYozgqw5F,Illumi (feat. Yuta Hashimoto),0,2,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,5cq3NofIdR5PWGzwq5DYQ8,Tu Fuga,2008-07-06,1,322816,False,4Egk9u3usCK553qD9BAzwh,Tu Fuga,6,1,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,224746,False,2quBwd04CbwCGhsSC9V2yN,Lenguas de Fuego,0,1,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,268466,False,22vrGMXHR3hasOsYjhYDTr,Corazón Cashpao,6,2,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,231813,False,6m0qSkWqmyeOBcdzfZW5ZR,Sed de Dragón,1,3,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,268826,True,1REYFaMFCVhOhajaOUOad4,Cumpita Carmelo,1,4,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,253280,True,0HMSTIOY4apB383B8uom2p,Por Esa Mujer,2,5,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,220240,True,0BEIJkVFIzLhQF3aofQFyS,Ramona,1,6,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,257800,True,3WGVvLni4obKsqHCIhHgY0,Chusheck,1,7,track,2026-02-01
+3IJgm6fAQMslQPgtMBAXn3,ZnQ2,1mw6PY2T8DfVp6gKe1EtRb,Chusheck,2015-09-12,8,252640,True,44Dex7nxfitZ329bjs8u6P,"5to ""C""",3,8,track,2026-02-01
+6XVQCKSZW3Y7CcMXaBavnE,MuteM,0ZPhdrDiN4kAQbD81KmWCQ,Bicephalous,2017,1,224745,False,6fFCzEEGQ8kONMz9envQQY,Bicephalous,0,1,track,2026-02-01
